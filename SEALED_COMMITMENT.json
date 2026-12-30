@@ -1,0 +1,8 @@
+{
+  "file": "sealed.enc",
+  "n_items": 250,
+  "cipher": "aes-256-cbc/pbkdf2",
+  "sha256_file": "a7c142f81accf3a86c199005f54fd00e3aae6ec1a4791a9e49f4d3e864f77066",
+  "sha256_key": "5af5c800b8281d7c70da5ee715a52f9716e1715d9988712def1ab905f8311ed5",
+  "note": "kljuc se cuva offline; objavljuje se tek poslije roka ili na zahtjev"
+}

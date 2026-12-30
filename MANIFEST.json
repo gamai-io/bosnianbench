@@ -1,0 +1,31 @@
+{
+  "name": "BosnianBench",
+  "version": "3.0",
+  "created": "2026-12-13",
+  "tasks": {
+    "tool_call": "d6aeafb47faa546fd8d75f6353b40e9ef083f9c9663497cd5eff22120556e215",
+    "classification": "10bcabaed512bfd4bdd8fa91c891b26c592c87fc9ff275ab0580f443f66fc908",
+    "ijekavica": "5b45db3f5efd7bcdb475e83a7ab17540713dbc02a2d3a007c724af0e00fc9a9e",
+    "topic_sib200": "9563975546f046f3ed5e5f7b33bb969d6c24ee2aa2b1d3beea30e09db86b6d9a",
+    "reading": "b8f56e2493fcc2522e53f6208e0dfd5b520cdb2cba30b4e8af55a7cdbd4c37d0",
+    "diacritics": "7ed68b6ea3da34c73a524df01afebbe7ace2a448ace442390f78a1517cb38de1"
+  },
+  "items_total": 2704,
+  "sealed": {
+    "file": "sealed.enc",
+    "n_items": 250,
+    "cipher": "aes-256-cbc/pbkdf2",
+    "sha256_file": "a7c142f81accf3a86c199005f54fd00e3aae6ec1a4791a9e49f4d3e864f77066",
+    "sha256_key": "5af5c800b8281d7c70da5ee715a52f9716e1715d9988712def1ab905f8311ed5",
+    "note": "kljuc se cuva offline; objavljuje se tek poslije roka ili na zahtjev"
+  },
+  "chance": {
+    "tool_call": 0.0,
+    "classification": 25.0,
+    "ijekavica": 0.0,
+    "reading": 0.0,
+    "topic_sib200": 14.29,
+    "diacritics": 0.0
+  },
+  "notes": "overall = ponderisano brojem itema; reporting: per-task + CI95 + iznad slucajnog"
+}

@@ -1,0 +1,18 @@
+BosnianBench © 2026 GAMA / BH-Language-AI
+
+SPDX-License-Identifier: CC-BY-SA-4.0
+
+Data files in this repository (tool_call.jsonl, classification.jsonl,
+ijekavica.jsonl, reading.jsonl, topic_sib200.jsonl) are licensed under
+Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0).
+
+Full legal text: https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+Exceptions / third-party content:
+- topic_sib200.jsonl: source dataset "Davlan/sib200" (Masakhane),
+  licensed CC BY 4.0. See https://huggingface.co/datasets/Davlan/sib200
+- ijekavica.jsonl and reading.jsonl contain text derived from
+  bs.wikipedia.org (dump 20231101), licensed CC BY-SA 4.0.
+  Per-item attribution is in the "source" field.
+
+The scorer (score.py) is released under the MIT license.

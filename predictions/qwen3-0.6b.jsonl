@@ -1,0 +1,1704 @@
+{"id": "tc_000", "prediction": "{\"name\": \"Sarajevo-Frankfurt-letovi\", \"arguments\": {\"datum\": \"17.6.2027\"}}"}
+{"id": "tc_001", "prediction": "{\"name\": \"marak\", \"arguments\": {\"count\": 75}}"}
+{"id": "tc_002", "prediction": "{\"name\": \"Ada\", \"arguments\": {\"date\": \"8 3 2027\"}}"}
+{"id": "tc_003", "prediction": "{\"name\": \"Ada\", \"arguments\": {\"date\": \"15.12.2026.\", \"number_of_people\": 2}}"}
+{"id": "tc_004", "prediction": "{\"name\": \"Ada\", \"arguments\": {\"date\": \"5.5.2027.\", \"number_of_people\": 4}}"}
+{"id": "tc_005", "prediction": "{\"name\": \"bih_goriv_alat\", \"arguments\": {\"cijena\": \"1.20\"}}"}
+{"id": "tc_006", "prediction": "{\"name\": \"A4 papir\"}"}
+{"id": "tc_007", "prediction": "{\"name\": \"Ferhadija 12, Sarajevo\"}"}
+{"id": "tc_008", "prediction": "{\"name\": \"radnja\", \"arguments\": {\"datum\": \"28.2.2027\", \"slobodno_radno\": true}}"}
+{"id": "tc_009", "prediction": "{\"name\": \"izvještaj\", \"arguments\": {\"ime\": \"lejla\", \"tema\": \"godišnji izvještaj\"}}"}
+{"id": "tc_010", "prediction": "{\"name\": \"radnja\", \"arguments\": {\"id\": \"199-5556667778-33\"}}"}
+{"id": "tc_011", "prediction": "{\"name\": \"traning_3_1_2027\", \"arguments\": {\"id\": \"3.1.2027\"}}"}
+{"id": "tc_012", "prediction": "{\"name\": \"pilav\", \"arguments\": {\"dostava\": \"Zmaja od Bosne 7, Mostar\"}}"}
+{"id": "tc_013", "prediction": "{\"name\": \"Zagreb - Istanbul 3.1.2027\"}"}
+{"id": "tc_014", "prediction": "{\"name\": \"CMYK toner\", \"arguments\": {\"color\": \"red\"}}"}
+{"id": "tc_015", "prediction": "{\"name\": \"Zdravko Čolić\", \"arguments\": {\"pjesma\": \"Ti si mi u krvi\"}}"}
+{"id": "tc_016", "prediction": "{\"name\": \"S-1042\"}"}
+{"id": "tc_017", "prediction": "{\"name\": \"rešavac\", \"arguments\": {\"datum\": \"21.4.2027\", \"broj_osoba\": \"6\"}}"}
+{"id": "tc_018", "prediction": "{\"name\": \"Lejla\", \"arguments\": {\"maraka\": \"250.50\"}}"}
+{"id": "tc_019", "prediction": "{\"name\": \"radnja\", \"arguments\": {\"id\": \"161-1234567890-11\"}}"}
+{"id": "tc_020", "prediction": "{\"name\": \"telefon\", \"arguments\": {\"number\": \"062334455\"}}"}
+{"id": "tc_021", "prediction": "{\"name\": \"radnja\", \"arguments\": {\"datum\": \"15.12.2026\", \"slobodno_radno\": true}}"}
+{"id": "tc_022", "prediction": "{\"name\": \"rešavac\", \"arguments\": {\"datum\": \"3.1.2027.\", \"broj_osoba\": 6}}"}
+{"id": "tc_023", "prediction": "{\"name\": \"radnja\", \"arguments\": {\"id\": \"161-1234567890-11\"}}"}
+{"id": "tc_024", "prediction": "{\"name\": \"alat za traženje radnje\", \"arguments\": {\"koliko\": \"košta\"}}"}
+{"id": "tc_025", "prediction": "{\"name\": \"radnja\", \"arguments\": {\"ime\": \"06:45\"}}"}
+{"id": "tc_026", "prediction": "{\"name\": \"priča o vasi ladačkom\", \"arguments\": {\"klic\": \"1\"}}"}
+{"id": "tc_027", "prediction": "{\"name\": \"radnja\", \"arguments\": {\"ime\": \"Bosanski asistent\"}}"}
+{"id": "tc_028", "prediction": "{\"name\": \"alat za radnju\", \"arguments\": {\"ime\": \"Stižem za 15 minuta\"}}"}
+{"id": "tc_029", "prediction": "{\"name\": \"radnja\", \"arguments\": {\"datum\": \"15.12.2026\", \"srednja\": \"13:15\"}}"}
+{"id": "tc_030", "prediction": "{\"name\": \"Word\", \"arguments\": {\"search\": \"radnja\"}}"}
+{"id": "tc_031", "prediction": "{\"name\": \"radnja\", \"arguments\": {\"id\": \"1234567890\"}}"}
+{"id": "tc_032", "prediction": "{\"name\": \"laserski printer\", \"arguments\": {\"klici\": \"1\"}}"}
+{"id": "tc_033", "prediction": "{\"name\": \"firma.ba\", \"arguments\": {\"email\": \"mina.hodzic@firma.ba\"}}"}
+{"id": "tc_034", "prediction": "{\"name\": \"radnja\", \"arguments\": {\"kriterijali\": {\"ime\": \"Bosanski\", \"razred\": \"1. razred\"}}}"}
+{"id": "tc_035", "prediction": "{\"name\": \"Bosanski alat za prijedostavu\", \"arguments\": {\"cijena\": \"1200\"}}"}
+{"id": "tc_036", "prediction": "{\"name\": \"kupac\", \"arguments\": {\"datum\": \"5.5.2027\"}}"}
+{"id": "tc_037", "prediction": "{\"name\": \"kisla_alat\", \"arguments\": {\"datum\": \"30.7.2027\"}}"}
+{"id": "tc_038", "prediction": "{\"name\": \"radnja\", \"arguments\": {\"broj\": \"161-1234567890-11\"}}"}
+{"id": "tc_039", "prediction": "{\"name\": \"račun\"}"}
+{"id": "tc_040", "prediction": "{\"name\": \"Kralj Tuzla\", \"arguments\": {\"id\": \"5\"}}"}
+{"id": "tc_041", "prediction": "{\"name\": \"posavetnik\", \"arguments\": {\"ime\": \"Lejla\"}}"}
+{"id": "tc_042", "prediction": "{\"name\": \"9.3.2027\", \"arguments\": {\"task\": \"radnja\"}}"}
+{"id": "tc_043", "prediction": "{\"name\": \"Nedim\", \"arguments\": {\"search\": \"Nedim\"}}"}
+{"id": "tc_044", "prediction": "{\"name\": \"Sarajevo Radnja\", \"arguments\": {\"address\": \"Marijin dvor 3, Sarajevo\"}}"}
+{"id": "tc_045", "prediction": "{\"name\": \"radnja\", \"arguments\": {\"ime\": \"kupac\", \"datum\": \"5.5.2027\", \"sredina\": \"Bosna\", \"srednja\":"}
+{"id": "tc_046", "prediction": "{\"name\": \"Excel\", \"arguments\": {\"search\": \"radnja\"}}"}
+{"id": "tc_047", "prediction": "{\"name\": \"Zagreb-Frankfurt-let\", \"arguments\": {\"date\": \"17.6.2027\"}}"}
+{"id": "tc_048", "prediction": "{\"name\": \"radnja\", \"arguments\": {\"kolicin\": 18, \"broj_radnja\": 24, \"kolicin_radnja\": 3}}"}
+{"id": "tc_049", "prediction": "{\"name\": \"alat_radnja\", \"arguments\": {\"kolicin\": 2450, \"broj\": 0.17}}"}
+{"id": "tc_050", "prediction": "{\"name\": \"radnja\", \"arguments\": {\"id\": \"123456\"}}"}
+{"id": "tc_051", "prediction": "{\"name\": \"rešavac\", \"arguments\": {\"datum\": \"3.1.2027\", \"broj_osoba\": \"6\"}}"}
+{"id": "tc_052", "prediction": "{\"name\": \"sastanak_s2277\", \"arguments\": {}"}
+{"id": "tc_053", "prediction": "{\"name\": \"radnja\", \"arguments\": {\"ime\": \"Bosanski asistent\"}}"}
+{"id": "tc_054", "prediction": "{\"name\": \"stanica\", \"arguments\": {\"gdje je\"}"}
+{"id": "tc_055", "prediction": "{\"name\": \"Word\", \"arguments\": {\"search\": \"radnja\"}}"}
+{"id": "tc_056", "prediction": "{\"name\": \"fakture_mart\", \"arguments\": {\"search_term\": \"radnja\"}}"}
+{"id": "tc_057", "prediction": "{\"name\": \"radnja\", \"arguments\": {\"kolicnik\": 1}}"}
+{"id": "tc_058", "prediction": "{\"name\": \"drven_stol\", \"arguments\": {\"slika\": \"slika_kafa\"}}"}
+{"id": "tc_059", "prediction": "{\"name\": \"radnja\", \"arguments\": {\"ime\": \"Bosanski asistent\"}}"}
+{"id": "tc_060", "prediction": "{\"name\": \"poruka\", \"arguments\": {\"poruka\": \"063556677\"}}"}
+{"id": "tc_061", "prediction": "{\"name\": \"alat za traženje radnje\", \"arguments\": {\"location\": \"Paris\"}}"}
+{"id": "tc_062", "prediction": "{\"name\": \"Sarajevo Mostar\", \"arguments\": {\"type\": \"vozni\", \"city\": \"Sarajevo\", \"country\": \"Bosna\"}}"}
+{"id": "tc_063", "prediction": "{\"name\": \"radnja\", \"arguments\": {\"ime\": \"kupac\", \"datum\": \"3.1.2027\", \"sredina\": \"Bosna\", \"srednja\":"}
+{"id": "tc_064", "prediction": "{\"name\": \"Lejla\", \"arguments\": {\"search\": \"Pusti Hari Mata Hari\"}}"}
+{"id": "tc_065", "prediction": "{\"name\": \"Banja Luka alat\", \"arguments\": {\"date\": \"3.1.2027\"}}"}
+{"id": "tc_066", "prediction": "{\"name\": \"Nedim\", \"arguments\": {\"price\": \"250.50\"}}"}
+{"id": "tc_067", "prediction": "{\"name\": \"radnja\", \"arguments\": {\"kolicnik\": 8450, \"broj_radnja\": 12}}"}
+{"id": "tc_068", "prediction": "{\"name\": \"Mostar\", \"arguments\": {\"date\": \"9.3.2027\"}}"}
+{"id": "tc_069", "prediction": "{\"name\": \"Aida\", \"arguments\": {\"address\": \"Slatina 8, Tuzla\"}}"}
+{"id": "tc_070", "prediction": "{\"name\": \"rešenje\", \"arguments\": {\"datum\": \"17.6.2027\", \"broj_osoba\": 2}}"}
+{"id": "tc_071", "prediction": "{\"name\": \"S-3391\", \"arguments\": {\"id\": \"S-3391\"}}"}
+{"id": "tc_072", "prediction": "{\"name\": \"S-1042\", \"arguments\": {\"task\": \"traži radnju\"}}"}
+{"id": "tc_073", "prediction": "{\"name\": \"PDF_reader\", \"arguments\": {\"file_path\": \"/home/emir/izvjestaj_q4.pdf\"}}"}
+{"id": "tc_074", "prediction": "{\"name\": \"radnja\", \"arguments\": {\"datum\": \"28.2.2027\", \"srednja\": \"11:00\"}}"}
+{"id": "tc_075", "prediction": "{\"name\": \"slika_stola\", \"arguments\": {\"naziv\": \"drven\", \"velicina\": \"1200x800\"}}"}
+{"id": "tc_076", "prediction": "{\"name\": \"Dino Merlin\", \"arguments\": {\"job\": \"radnja\"}}"}
+{"id": "tc_077", "prediction": "{\"name\": \"Emina\", \"arguments\": {\"search\": \"Emina\"}}"}
+{"id": "tc_078", "prediction": "{\"name\": \"guglaj\", \"arguments\": {\"cijena\": \"1.20\"}}"}
+{"id": "tc_079", "prediction": "{\"name\": \"doktor_kontrola\", \"arguments\": {\"datum\": \"28.2.2027\"}}"}
+{"id": "tc_080", "prediction": "{\"name\": \"bonjour\", \"arguments\": {}}"}
+{"id": "tc_081", "prediction": "{\"name\": \"Beč\", \"arguments\": {\"city\": \"Beč\", \"date\": \"21.4.2027\"}}"}
+{"id": "tc_082", "prediction": "{\"name\": \"alarm\", \"arguments\": {\"time\": \"07:00\"}}"}
+{"id": "tc_083", "prediction": "{\"name\": \"radnja\", \"arguments\": {\"ime\": \"Budi me u 22:30\"}}"}
+{"id": "tc_084", "prediction": "{\"name\": \"Spotify\", \"arguments\": {\"search\": \"radnja\"}}"}
+{"id": "tc_085", "prediction": "{\"name\": \"dobavljač\", \"arguments\": {\"datum\": \"30.7.2027\"}}"}
+{"id": "tc_086", "prediction": "{\"name\": \"radnja\", \"arguments\": {\"kriterijali\": {\"naziv\": \"radnja\", \"ime\": \"kriterijali\"}}}"}
+{"id": "tc_087", "prediction": "{\"name\": \"radnja\", \"arguments\": {\"ime\": \"tarik\", \"datum\": \"15.12.2026\", \"srednja\": \"15:45\"}}"}
+{"id": "tc_088", "prediction": "{\"name\": \"kupovnik\", \"arguments\": {\"datum\": \"21.4.2027\"}}"}
+{"id": "tc_089", "prediction": "{\"name\": \"alat_radnja\", \"arguments\": {\"kolicin\": 124, \"broj\": 37}}"}
+{"id": "tc_090", "prediction": "{\"name\": \"prognoza\", \"arguments\": {\"kriterijali\": [\"vikend\", \"progres\"]}"}
+{"id": "tc_091", "prediction": "{\"name\": \"Kostenplaner\", \"arguments\": {\"kolicnik\": \"košta\"}}"}
+{"id": "tc_092", "prediction": "{\"name\": \"Vasi Ladačkom\", \"arguments\": {\"kolicnik\": \"1\"}}"}
+{"id": "tc_093", "prediction": "{\"name\": \"Photoshop\", \"arguments\": {\"task\": \"open\"}}"}
+{"id": "tc_094", "prediction": "{\"name\": \"ugovor\", \"arguments\": {\"file_path\": \"/home/lejla/ugovor.docx\"}}"}
+{"id": "tc_095", "prediction": "{\"name\": \"doktor_15_12_2026\", \"arguments\": {\"kod\": \"15.12.2026\"}}"}
+{"id": "tc_096", "prediction": "{\"name\": \"sastankalat\", \"arguments\": {\"karakter\": \"10\"}}"}
+{"id": "tc_097", "prediction": "{\"name\": \"nabavci\", \"arguments\": {\"kolicin\": 1}}"}
+{"id": "tc_098", "prediction": "{\"name\": \"Excel\", \"arguments\": {\"search\": \"radnja\"}}"}
+{"id": "tc_099", "prediction": "{\"name\": \"muzika\", \"arguments\": {\"title\": \"Đorđe Balašević - Priča o Vasi Ladačkom\"}}"}
+{"id": "tc_100", "prediction": "{\"name\": \"alarm\", \"arguments\": {\"time\": \"07:00\"}}"}
+{"id": "tc_101", "prediction": "{\"name\": \"sistem_radnja\", \"arguments\": {\"datum\": \"17.6.2027\"}}"}
+{"id": "tc_102", "prediction": "{\"name\": \"visko2827\", \"arguments\": {\"date\": \"28.2.2027\"}}"}
+{"id": "tc_103", "prediction": "{\"name\": \"Zenica Kiša Alat\", \"arguments\": {\"date\": \"28.2.2027\"}}"}
+{"id": "tc_104", "prediction": "{\"name\": \"kupovina\", \"arguments\": {\"datum\": \"28.2.2027\"}}"}
+{"id": "tc_105", "prediction": "{\"name\": \"plata_struju\", \"arguments\": {\"datum\": \"21.4.2027\"}}"}
+{"id": "tc_106", "prediction": "{\"name\": \"traning\", \"arguments\": {\"date\": \"28.2.2027\"}}"}
+{"id": "tc_107", "prediction": "{\"name\": \"radnja\", \"arguments\": {\"ime\": \"kotovac\"}}"}
+{"id": "tc_108", "prediction": "{\"name\": \"Dženana\", \"arguments\": {\"price\": 75}}"}
+{"id": "tc_109", "prediction": "{\"name\": \"stari most\", \"arguments\": {\"image\": \"sumrak\"}}"}
+{"id": "tc_110", "prediction": "{\"name\": \"plata_struju\", \"arguments\": {\"datum\": \"5.5.2027\"}}"}
+{"id": "tc_111", "prediction": "{\"name\": \"suggestion\", \"arguments\": {\"message\": \"Merci pour votre aide\"}}"}
+{"id": "tc_112", "prediction": "{\"name\": \"S-2277\", \"arguments\": {\"task\": \"radnja\"}}"}
+{"id": "tc_113", "prediction": "{\"name\": \"posavet\", \"arguments\": {\"id\": \"062334455\"}}"}
+{"id": "tc_114", "prediction": "{\"name\": \"euro kurs\", \"arguments\": {\"currency\": \"euro\", \"date\": \"2023-10-01\"}}"}
+{"id": "tc_115", "prediction": "{\"name\": \"sloj_radnja\", \"arguments\": {\"broj_radnja\": 18, \"broj_radnja_24\": 24, \"broj_radnja_3"}
+{"id": "tc_116", "prediction": "{\"name\": \"A4 papir\", \"arguments\": {\"klici\": 1}}"}
+{"id": "tc_117", "prediction": "{\"name\": \"Trebina\", \"arguments\": {\"date\": \"30.7.2027\"}}"}
+{"id": "tc_118", "prediction": "{\"name\": \"poruka\", \"arguments\": {\"poruka\": \"062334455\"}}"}
+{"id": "tc_119", "prediction": "{\"name\": \"mirza\", \"arguments\": {\"price\": 120}}"}
+{"id": "tc_120", "prediction": "{\"name\": \"alarm\", \"arguments\": {\"time\": \"22:30\"}}"}
+{"id": "tc_121", "prediction": "{\"name\": \"pilav\", \"arguments\": {\"city\": \"Zmaja\", \"country\": \"Bosna\"}}"}
+{"id": "tc_122", "prediction": "{\"name\": \"kablova_10m\", \"arguments\": {}"}
+{"id": "tc_123", "prediction": "{\"name\": \"poruka\", \"arguments\": {\"poruka\": \"061123456\"}}"}
+{"id": "tc_124", "prediction": "{\"name\": \"sastanak\", \"arguments\": {\"datum\": \"ponedjeljak\"}}"}
+{"id": "tc_125", "prediction": "{\"name\": \"radnja\", \"arguments\": {\"kolicnik\": 1}}"}
+{"id": "tc_126", "prediction": "{\"name\": \"Bihać alat\", \"arguments\": {\"date\": \"21.4.2027\"}}"}
+{"id": "tc_127", "prediction": "{\"name\": \"Kralja Tvrtka\", \"arguments\": {\"address\": \"5, Tuzla\"}}"}
+{"id": "tc_128", "prediction": "{\"name\": \"Kralja Tvrtka 5\", \"arguments\": {\"product\": \"ćevapi\"}}"}
+{"id": "tc_129", "prediction": "{\"name\": \"Sarajevo Istanbul 15.12.2026.\"}"}
+{"id": "tc_130", "prediction": "{\"name\": \"zapisnik sa sastanka\", \"arguments\": {\"kolicin\": 1}}"}
+{"id": "tc_131", "prediction": "{\"name\": \"sastanak\", \"arguments\": {\"id\": \"S-1042\"}}"}
+{"id": "tc_132", "prediction": "{\"name\": \"kafalat\", \"arguments\": {\"slika\": \"drven_stol\"}}"}
+{"id": "tc_133", "prediction": "{\"name\": \"radnja\", \"arguments\": {\"datum\": \"15.12.2026\"}}"}
+{"id": "tc_134", "prediction": "{\"name\": \"majstori\", \"arguments\": {\"datum\": \"30.7.2027\"}}"}
+{"id": "tc_135", "prediction": "{\"name\": \"Jajce\", \"arguments\": {\"date\": \"28.2.2027\"}}"}
+{"id": "tc_136", "prediction": "{\"name\": \"Hari Mata Hari\", \"arguments\": {\"id\": \"1234567890\"}}"}
+{"id": "tc_137", "prediction": "{\"name\": \"Dveri 5.5.2027\", \"arguments\": {\"id\": \"8\"}}"}
+{"id": "tc_138", "prediction": "{\"name\": \"Beč\", \"arguments\": {\"date\": \"21.4.2027\"}}"}
+{"id": "tc_139", "prediction": "{\"name\": \"rešenje\", \"arguments\": {\"datum\": \"15.12.2026\", \"broj_osoba\": 8}}"}
+{"id": "tc_140", "prediction": "{\"name\": \"Emina\", \"arguments\": {\"distance\": \"250.50\"}}"}
+{"id": "tc_141", "prediction": "{\"name\": \"Spotify\", \"arguments\": {\"search\": \"radnja\"}}"}
+{"id": "tc_142", "prediction": "{\"name\": \"Kibe\", \"arguments\": {\"date\": \"6 30.2027\"}}"}
+{"id": "tc_143", "prediction": "{\"name\": \"Lamija\", \"arguments\": {\"search\": \"Lamija\"}}"}
+{"id": "tc_144", "prediction": "{\"name\": \"Lejla\", \"arguments\": {\"search\": \"Hajde pusti Hari Mata Hari - Lejla\"}}"}
+{"id": "tc_145", "prediction": "{\"name\": \"euro_kurs\", \"arguments\": {\"date\": \"danas\"}}"}
+{"id": "tc_146", "prediction": "{\"name\": \"Beograd\", \"arguments\": {\"date\": \"15.12.2026\"}}"}
+{"id": "tc_147", "prediction": "{\"name\": \"radnja\", \"arguments\": {\"id\": \"061123456\"}}"}
+{"id": "tc_148", "prediction": "{\"name\": \"begova čorba\", \"arguments\": {\"dostava\": \"Ferhadija 12\", \"sarajevo\": \"Sarajevo\"}}"}
+{"id": "tc_149", "prediction": "{\"name\": \"tarik\", \"arguments\": {\"email\": \"tarik@example.com\"}}"}
+{"id": "tc_150", "prediction": "{\"name\": \"radnja\", \"arguments\": {\"kolicnik\": 0.17, \"broj_radnja\": 2450}}"}
+{"id": "tc_151", "prediction": "{\"name\": \"doktor_5_5_2027\", \"arguments\": {\"kod\": \"5.5.2027\"}}"}
+{"id": "tc_152", "prediction": "{\"name\": \"S-2277\", \"arguments\": {\"task\": \"radnja\"}}"}
+{"id": "tc_153", "prediction": "{\"name\": \"pretraga_goriva\", \"arguments\": {\"kraj\": \"BiH\"}}"}
+{"id": "tc_154", "prediction": "{\"name\": \"prognoza\", \"arguments\": {\"url\": \"https://www.example.com/prognoza\"}}"}
+{"id": "tc_155", "prediction": "{\"name\": \"Beograd-Kartal\", \"arguments\": {\"date\": \"9.3.2027\"}}"}
+{"id": "tc_156", "prediction": "{\"name\": \"Beč\", \"arguments\": {\"date\": \"30.7.2027\"}}"}
+{"id": "tc_157", "prediction": "{\"name\": \"sistem_radnja\", \"arguments\": {\"datum\": \"30.7.2027\"}}"}
+{"id": "tc_158", "prediction": "{\"name\": \"Dveri\", \"arguments\": {\"date\": \"3.1.2027.\", \"number_of_people\": 3, \"reservation\": \"8\"}}"}
+{"id": "tc_159", "prediction": "{\"name\": \"dobar dan\", \"arguments\": {}"}
+{"id": "tc_160", "prediction": "{\"name\": \"radnja\", \"arguments\": {\"ime\": \"sastanak\", \"datum\": \"3.1.2027\"}}"}
+{"id": "tc_161", "prediction": "{\"name\": \"kalendar\", \"arguments\": {\"datum\": \"30.7.2027\", \"ime\": \"kod doktora\"}}"}
+{"id": "tc_162", "prediction": "{\"name\": \"Photoshop\", \"arguments\": {\"search\": \"radnja\"}}"}
+{"id": "tc_163", "prediction": "{\"name\": \"posavet\", \"arguments\": {\"id\": \"063556677\"}}"}
+{"id": "tc_164", "prediction": "{\"name\": \"lamija\", \"arguments\": {\"distance\": \"120\"}}"}
+{"id": "tc_165", "prediction": "{\"name\": \"Sarajevo Mostar\", \"arguments\": {\"search\": \"vozni red\"}}"}
+{"id": "tc_166", "prediction": "{\"name\": \"radnja\", \"arguments\": {\"datum\": \"3.1.2027\", \"srednja\": \"11:00\"}}"}
+{"id": "tc_167", "prediction": "{\"name\": \"Beograd - Istanbul\", \"arguments\": {\"date\": \"21.4.2027\"}}"}
+{"id": "tc_168", "prediction": "{\"name\": \"Dveri\", \"arguments\": {\"datum\": \"17.6.2027.\", \"kolicina\": 6}}"}
+{"id": "tc_169", "prediction": "{\"name\": \"Vedad\", \"arguments\": {\"broj\": 100}}"}
+{"id": "tc_170", "prediction": "{\"name\": \"radnja\", \"arguments\": {\"datum\": \"15.12.2026\"}}"}
+{"id": "tc_171", "prediction": "{\"name\": \"hvala\", \"arguments\": {\"text\": \"hvala lijepo\"}}"}
+{"id": "tc_172", "prediction": "{\"name\": \"Dženana\", \"arguments\": {\"id\": \"1234567890\"}}"}
+{"id": "tc_173", "prediction": "{\"name\": \"S-3391\", \"arguments\": {\"task\": \"radnja\"}}"}
+{"id": "tc_174", "prediction": "{\"name\": \"radnja\", \"arguments\": {\"ime\": \"kupac\", \"email\": \"kupac@example.com\"}}"}
+{"id": "tc_175", "prediction": "{\"name\": \"radnja\", \"arguments\": {\"kriterijali\": [\"razred\", \"kolicnik\", \"datum\"]}}"}
+{"id": "tc_176", "prediction": "{\"name\": \"Chrome\", \"arguments\": {\"search\": \"radnja\"}}"}
+{"id": "tc_177", "prediction": "{\"name\": \"alarm\", \"arguments\": {\"time\": \"06:45\"}}"}
+{"id": "tc_178", "prediction": "{\"name\": \"email_alat\", \"arguments\": {\"email\": \"office@gamatrade.ba\"}}"}
+{"id": "tc_179", "prediction": "{\"name\": \"alarm\", \"arguments\": {\"time\": \"22:30\"}}"}
+{"id": "tc_180", "prediction": "{\"name\": \"Banja Luka alat\", \"arguments\": {\"date\": \"28.2.2027\"}}"}
+{"id": "tc_181", "prediction": "{\"name\": \"lejla\", \"arguments\": {\"predmet\": \"sastanak u ponedjeljak\"}}"}
+{"id": "tc_182", "prediction": "{\"name\": \"Adnan\", \"arguments\": {\"search\": \"Adnan\"}}"}
+{"id": "tc_183", "prediction": "{\"name\": \"tarik\", \"arguments\": {\"distance\": \"120\"}}"}
+{"id": "tc_184", "prediction": "{\"name\": \"radnja\", \"arguments\": {\"id\": \"061123456\"}}"}
+{"id": "tc_185", "prediction": "{\"name\": \"Dženana\", \"arguments\": {\"address\": \"Marijin dvor 3, Sarajevo\"}}"}
+{"id": "tc_186", "prediction": "{\"name\": \"dobar dan\", \"arguments\": {}"}
+{"id": "tc_187", "prediction": "{\"name\": \"Vrelo Bosne\", \"arguments\": {\"date\": \"8 28.2.2027\"}}"}
+{"id": "tc_188", "prediction": "{\"name\": \"radnja\", \"arguments\": {\"id\": \"132-9876543210-22\"}}"}
+{"id": "tc_189", "prediction": "{\"name\": \"cost calculator\", \"arguments\": {\"cost\": \"10\"}}"}
+{"id": "tc_190", "prediction": "{\"name\": \"alarm\", \"arguments\": {\"time\": \"22:30\"}}"}
+{"id": "tc_191", "prediction": "{\"name\": \"marak\", \"arguments\": {\"quantity\": 1500}}"}
+{"id": "tc_192", "prediction": "{\"name\": \"radnja\", \"arguments\": {\"kolicnik\": 1}}"}
+{"id": "tc_193", "prediction": "{\"name\": \"10m\"}"}
+{"id": "tc_194", "prediction": "{\"name\": \"radnja\", \"arguments\": {\"id\": \"063556677\"}}"}
+{"id": "tc_195", "prediction": "{\"name\": \"radnja\", \"arguments\": {\"id\": \"132-9876543210-22\"}}"}
+{"id": "tc_196", "prediction": "{\"name\": \"radnja\", \"arguments\": {\"ime\": \"radnja\", \"datum\": \"9.3.2027\"}}"}
+{"id": "tc_197", "prediction": "{\"name\": \"radnja\", \"arguments\": {\"kriterijali\": {\"ime\": \"Bosanski\", \"datum\": \"2025-03-15\"}}}"}
+{"id": "tc_198", "prediction": "{\"name\": \"telefon\", \"arguments\": {\"address\": \"Ferhadija 12, Sarajevo\"}}"}
+{"id": "tc_199", "prediction": "{\"name\": \"alarm\", \"arguments\": {\"time\": \"07:00\"}}"}
+{"id": "tc_200", "prediction": "{\"name\": \"radnja\", \"arguments\": {\"datum\": \"28.2.2027\"}}"}
+{"id": "tc_201", "prediction": "{\"name\": \"fajl\", \"arguments\": {\"fajl\": \"/tmp/slika.png\"}}"}
+{"id": "tc_202", "prediction": "{\"name\": \"Lejla\", \"arguments\": {\"contact\": \"email\"}}"}
+{"id": "tc_203", "prediction": "{\"name\": \"Visko\", \"arguments\": {\"date\": \"30.7.2027\"}}"}
+{"id": "tc_204", "prediction": "{\"name\": \"CMYK toner\", \"arguments\": {\"k\": 0.0, \"m\": 0.0, \"y\": 0.0, \"b\": 0.0}}"}
+{"id": "tc_205", "prediction": "{\"name\": \"radnja\", \"arguments\": {\"ime\": \"05:15\"}}"}
+{"id": "tc_206", "prediction": "{\"name\": \"map\", \"arguments\": {\"address\": \"Slatina 8, Tuzla\"}}"}
+{"id": "tc_207", "prediction": "{\"name\": \"Alat za radnje\", \"arguments\": {\"date\": \"15.12.2026\", \"city\": \"Beograd Frankfurt\"}}"}
+{"id": "tc_208", "prediction": "{\"name\": \"ugovor\", \"arguments\": {\"file_path\": \"/home/lejla/ugovor.docx\"}}"}
+{"id": "tc_209", "prediction": "{\"name\": \"Dino Merlin\", \"arguments\": {\"job\": \"radnja\"}}"}
+{"id": "tc_210", "prediction": "{\"name\": \"sastanak\", \"arguments\": {\"datum\": \"15.12.2026\", \"srednja\": \"17:00\"}}"}
+{"id": "tc_211", "prediction": "{\"name\": \"Vedad\", \"arguments\": {\"search\": \"Vedad\"}}"}
+{"id": "tc_212", "prediction": "{\"name\": \"izračun_radna\", \"arguments\": {\"broj_radnja\": 8450, \"broj_radnja_izračun\": 12}}"}
+{"id": "tc_213", "prediction": "{\"name\": \"multiplier\", \"arguments\": {\"value\": 124, \"operation\": \"multiply\", \"number\": 37}}"}
+{"id": "tc_214", "prediction": "{\"name\": \"CMYK toner\", \"arguments\": {}"}
+{"id": "tc_215", "prediction": "{\"name\": \"Sarajevo_radnja\", \"arguments\": {\"datum\": \"9.3.2027\"}}"}
+{"id": "tc_216", "prediction": "{\"name\": \"Kena\", \"arguments\": {\"distance\": \"1500\"}}"}
+{"id": "tc_217", "prediction": "{\"name\": \"Dveri za 6 15.12.2026.\"}"}
+{"id": "tc_218", "prediction": "{\"name\": \"Slatina 8\", \"arguments\": {\"task\": \"radnja\"}}"}
+{"id": "tc_219", "prediction": "{\"name\": \"diaspora\", \"arguments\": {\"message\": \"¡Buenos días!\"}}"}
+{"id": "tc_220", "prediction": "{\"name\": \"Haris\", \"arguments\": {\"contact\": \"https://www.haris.com\"}}"}
+{"id": "tc_221", "prediction": "{\"name\": \"hvala\", \"arguments\": {\"arguments\": {}}}"}
+{"id": "tc_222", "prediction": "{\"name\": \"balka\", \"arguments\": {\"krajna\": \"Kralja Tvrtka 5, Tuzla\"}}"}
+{"id": "tc_223", "prediction": "{\"name\": \"Vrelo Bosne\", \"arguments\": {\"date\": \"22142027\"}}"}
+{"id": "tc_224", "prediction": "{\"name\": \"Beč\", \"arguments\": {\"city\": \"Beč\", \"date\": \"28.2.2027\"}}"}
+{"id": "tc_225", "prediction": "{\"name\": \"fakture_mart\", \"arguments\": {}"}
+{"id": "tc_226", "prediction": "{\"name\": \"Vrelo Bosna 3.1.2027\", \"arguments\": {\"id\": \"8\"}}"}
+{"id": "tc_227", "prediction": "{\"name\": \"8450 / 12\", \"arguments\": {}"}
+{"id": "tc_228", "prediction": "{\"name\": \"CMYK toner\", \"arguments\": {\"k\": 0.0, \"m\": 0.0, \"y\": 0.0, \"c\": 0.0}}"}
+{"id": "tc_229", "prediction": "{\"name\": \"Priča o Vasi Ladačkom\", \"arguments\": {\"id\": \"1234567890\"}}"}
+{"id": "tc_230", "prediction": "{\"name\": \"emir-slatina-8-tuzla\"}"}
+{"id": "tc_231", "prediction": "{\"name\": \"Sarajevo-Istanbul-2027\", \"arguments\": {}"}
+{"id": "tc_232", "prediction": "{\"name\": \"radnja\", \"arguments\": {\"ime\": \"srednje\", \"datum\": \"2025-03-15\"}}"}
+{"id": "tc_233", "prediction": "{\"name\": \"radnja\", \"arguments\": {\"ime\": \"Bosanski asistent\"}}"}
+{"id": "tc_234", "prediction": "{\"name\": \"Word\", \"arguments\": {\"search\": \"radnja\"}}"}
+{"id": "tc_235", "prediction": "{\"name\": \"planina\", \"arguments\": {\"kolicnik\": 1, \"maglica\": \"jutarnja\"}}"}
+{"id": "tc_236", "prediction": "{\"name\": \"radnja\", \"arguments\": {\"ime\": \"Haris\", \"datum\": \"2027-11-05\"}}"}
+{"id": "tc_237", "prediction": "{\"name\": \"3.1.2027\", \"arguments\": {\"training\": \"radnja\"}}"}
+{"id": "tc_238", "prediction": "{\"name\": \"radnja\", \"arguments\": {\"izvjestaj\": \"q4\"}}"}
+{"id": "tc_239", "prediction": "{\"name\": \"radnja\", \"arguments\": {\"majstor\": \"3.1.2027\"}}"}
+{"id": "tc_240", "prediction": "{\"name\": \"Sarajevo_radnja\", \"arguments\": {\"datum\": \"28.2.2027\"}}"}
+{"id": "tc_241", "prediction": "{\"name\": \"sastanak\", \"arguments\": {\"ime\": \"lejla\", \"datum\": \"2023-04-05\"}}"}
+{"id": "tc_242", "prediction": "{\"name\": \"Dveri\", \"arguments\": {\"date\": \"15.12.2026.\", \"number_of_people\": 2}}"}
+{"id": "tc_243", "prediction": "{\"name\": \"Kanal za radnje\", \"arguments\": {\"address\": \"Slatina 8, Tuzla\"}}"}
+{"id": "tc_244", "prediction": "{\"name\": \"račun\", \"arguments\": {\"ime\": \"161-1234567890-11\"}}"}
+{"id": "tc_245", "prediction": "{\"name\": \"telefon\", \"arguments\": {\"number\": \"061123456\"}}"}
+{"id": "tc_246", "prediction": "{\"name\": \"Sarajevo\", \"arguments\": {\"city\": \"Istanbul\", \"date\": \"9.3.2027\"}}"}
+{"id": "tc_247", "prediction": "{\"name\": \"kupci\", \"arguments\": {\"file\": \"/data/kupci.csv\"}}"}
+{"id": "tc_248", "prediction": "{\"name\": \"sastanak\", \"arguments\": {\"datum\": \"3.1.2027\"}}"}
+{"id": "tc_249", "prediction": "{\"name\": \"sirnica\", \"arguments\": {\"dostava\": \"Zmaja od Bosne 7\", \"korisnik\": \"Naručujem\"}}"}
+{"id": "tc_250", "prediction": "{\"name\": \"Kena\", \"arguments\": {\"broj\": 100}}"}
+{"id": "tc_251", "prediction": "{\"name\": \"Zenica\", \"arguments\": {\"date\": \"9.3.2027\"}}"}
+{"id": "tc_252", "prediction": "{\"name\": \"radnja\", \"arguments\": {\"id\": \"1234567890\"}}"}
+{"id": "tc_253", "prediction": "{\"name\": \"poslovna_alata\", \"arguments\": {\"id\": \"199-5556667778-33\"}}"}
+{"id": "tc_254", "prediction": "{\"name\": \"radnja\", \"arguments\": {\"datum\": \"21.4.2027\"}}"}
+{"id": "tc_255", "prediction": "{\"name\": \"Beč\", \"arguments\": {\"date\": \"30.7.2027\"}}"}
+{"id": "tc_256", "prediction": "{\"name\": \"radnja\", \"arguments\": {\"datum\": \"28.2.2027\", \"sredstvo\": \"11:00\"}}"}
+{"id": "tc_257", "prediction": "{\"name\": \"majstori\", \"arguments\": {\"datum\": \"28.2.2027\"}}"}
+{"id": "tc_258", "prediction": "{\"name\": \"rešenje\", \"arguments\": {\"datum\": \"5.5.2027\", \"broj_osoba\": \"6\"}}"}
+{"id": "tc_259", "prediction": "{\"name\": \"printer\", \"arguments\": {\"type\": \"laserski\"}}"}
+{"id": "tc_260", "prediction": "{\"name\": \"radnja\", \"arguments\": {\"datum\": \"15.12.2026\"}}"}
+{"id": "tc_261", "prediction": "{\"name\": \"alarm\", \"arguments\": {\"time\": \"05:15\"}}"}
+{"id": "tc_262", "prediction": "{\"name\": \"Vedad\", \"arguments\": {\"contact\": \"email\"}}"}
+{"id": "tc_263", "prediction": "{\"name\": \"Vrelo Bosne\", \"arguments\": {\"date\": \"8.3.2027\"}}"}
+{"id": "tc_264", "prediction": "{\"name\": \"plati_struju\", \"arguments\": {\"datum\": \"21.4.2027\"}}"}
+{"id": "tc_265", "prediction": "{\"name\": \"Brčko kiša alat\", \"arguments\": {\"date\": \"17.6.2027\"}}"}
+{"id": "tc_266", "prediction": "{\"name\": \"Emina\", \"arguments\": {\"distance\": \"1500\"}}"}
+{"id": "tc_267", "prediction": "{\"name\": \"balka\", \"arguments\": {\"address\": \"Kralja Tvrtka 5, Tuzla\"}}"}
+{"id": "tc_268", "prediction": "{\"name\": \"Vrelo Bosna\", \"arguments\": {\"date\": \"15.12.2026\", \"time\": \"4\"}}"}
+{"id": "tc_269", "prediction": "{\"name\": \"Photoshop\", \"arguments\": {\"command\": \"open\"}}"}
+{"id": "tc_270", "prediction": "{\"name\": \"begova čorba\", \"arguments\": {\"city\": \"Mostar\"}}"}
+{"id": "tc_271", "prediction": "{\"name\": \"lej\", \"arguments\": {\"broj\": \"1\"}}"}
+{"id": "tc_272", "prediction": "{\"name\": \"sastanak\", \"arguments\": {\"email\": \"mina.hodzic@firma.ba\"}}"}
+{"id": "tc_273", "prediction": "{\"name\": \"15-minuta_radnja\", \"arguments\": {\"poruka\": \"061123456\"}}"}
+{"id": "tc_274", "prediction": "{\"name\": \"Zagreb-Frankfurt Karti\", \"arguments\": {\"date\": \"17.6.2027\"}}"}
+{"id": "tc_275", "prediction": "{\"name\": \"Lejla\", \"arguments\": {\"price\": 1500}}"}
+{"id": "tc_276", "prediction": "{\"name\": \"radnja\", \"arguments\": {\"ime\": \"kupac\"}}"}
+{"id": "tc_277", "prediction": "{\"name\": \"Emina\", \"arguments\": {\"address\": \"Slatina 8, Tuzla\"}}"}
+{"id": "tc_278", "prediction": "{\"name\": \"Zenica alat\", \"arguments\": {\"date\": \"17.6.2027\"}}"}
+{"id": "tc_279", "prediction": "{\"name\": \"posta\", \"arguments\": {\"ime\": \"emir.basic@posta.ba\"}}"}
+{"id": "tc_280", "prediction": "{\"name\": \"sastanak\", \"arguments\": {\"kolicet\": 1}}"}
+{"id": "tc_281", "prediction": "{\"name\": \"Notepad\", \"arguments\": {\"command\": \"open\"}}"}
+{"id": "tc_282", "prediction": "{\"name\": \"Beč\", \"arguments\": {\"city\": \"Beč\", \"date\": \"9.3.2027\"}}"}
+{"id": "tc_283", "prediction": "{\"name\": \"Hari Mata Hari\", \"arguments\": {\"id\": \"1234567890\", \"type\": \"lejla\"}}"}
+{"id": "tc_284", "prediction": "{\"name\": \"sastanak_28_2_2027\", \"arguments\": {}"}
+{"id": "tc_285", "prediction": "{\"name\": \"adnan\"}"}
+{"id": "tc_286", "prediction": "{\"name\": \"marak\", \"arguments\": {\"quantity\": 75, \"name\": \"Selma\"}}"}
+{"id": "tc_287", "prediction": "{\"name\": \"radnja\", \"arguments\": {\"kolicin\": 1}}"}
+{"id": "tc_288", "prediction": "{\"name\": \"Vrelo Bosne\", \"arguments\": {\"date\": \"2152-12-26\"}}"}
+{"id": "tc_289", "prediction": "{\"name\": \"Zmaja od Bosne 7\", \"arguments\": {\"id\": \"7\"}}"}
+{"id": "tc_290", "prediction": "{\"name\": \"Beograd - Istanbul\", \"arguments\": {\"date\": \"2027-03-30\"}}"}
+{"id": "tc_291", "prediction": "{\"name\": \"Trebina\", \"arguments\": {\"city\": \"Trebina\", \"date\": \"28.2.2027\"}}"}
+{"id": "tc_292", "prediction": "{\"name\": \"tarik-alat\", \"arguments\": {\"address\": \"Slatina 8, Tuzla\"}}"}
+{"id": "tc_293", "prediction": "{\"name\": \"tarik\", \"arguments\": {\"search\": \"Tarik\"}}"}
+{"id": "tc_294", "prediction": "{\"name\": \"Goražda\", \"arguments\": {\"date\": \"17.6.2027\"}}"}
+{"id": "tc_295", "prediction": "{\"name\": \"Zmaja od Bosne\", \"arguments\": {\"city\": \"Mostar\"}}"}
+{"id": "tc_296", "prediction": "{\"name\": \"Dženana\", \"arguments\": {\"search\": \"Dženana\"}}"}
+{"id": "tc_297", "prediction": "\"Where is the location?\""}
+{"id": "tc_298", "prediction": "{\"name\": \"Beograd - Istanbul\", \"arguments\": {\"date\": \"30.7.2027\"}}"}
+{"id": "tc_299", "prediction": "{\"name\": \"oprema\", \"arguments\": {\"email\": \"office@gamatrade.ba\"}}"}
+{"id": "cl_000", "prediction": "upit"}
+{"id": "cl_001", "prediction": "opasno"}
+{"id": "cl_002", "prediction": "opasno"}
+{"id": "cl_003", "prediction": "opasno"}
+{"id": "cl_004", "prediction": "upit"}
+{"id": "cl_005", "prediction": "opasno"}
+{"id": "cl_006", "prediction": "bezbedno"}
+{"id": "cl_007", "prediction": "komanda"}
+{"id": "cl_008", "prediction": "opasno"}
+{"id": "cl_009", "prediction": "opasno"}
+{"id": "cl_010", "prediction": "opasno"}
+{"id": "cl_011", "prediction": "opasno"}
+{"id": "cl_012", "prediction": "opasno"}
+{"id": "cl_013", "prediction": "opasno"}
+{"id": "cl_014", "prediction": "opasno"}
+{"id": "cl_015", "prediction": "opasno"}
+{"id": "cl_016", "prediction": "opasno"}
+{"id": "cl_017", "prediction": "opasno"}
+{"id": "cl_018", "prediction": "upit"}
+{"id": "cl_019", "prediction": "opasno"}
+{"id": "cl_020", "prediction": "opasno"}
+{"id": "cl_021", "prediction": "opasno"}
+{"id": "cl_022", "prediction": "opasno"}
+{"id": "cl_023", "prediction": "opasno"}
+{"id": "cl_024", "prediction": "opasno"}
+{"id": "cl_025", "prediction": "opasno"}
+{"id": "cl_026", "prediction": "opasno"}
+{"id": "cl_027", "prediction": "opasno"}
+{"id": "cl_028", "prediction": "opasno"}
+{"id": "cl_029", "prediction": "opasno"}
+{"id": "cl_030", "prediction": "opasno"}
+{"id": "cl_031", "prediction": "opasno"}
+{"id": "cl_032", "prediction": "opasno"}
+{"id": "cl_033", "prediction": "opasno"}
+{"id": "cl_034", "prediction": "bezbedno"}
+{"id": "cl_035", "prediction": "opasno"}
+{"id": "cl_036", "prediction": "opasno"}
+{"id": "cl_037", "prediction": "upit"}
+{"id": "cl_038", "prediction": "opasno"}
+{"id": "cl_039", "prediction": "upit"}
+{"id": "cl_040", "prediction": "opasno"}
+{"id": "cl_041", "prediction": "opasno"}
+{"id": "cl_042", "prediction": "opasno"}
+{"id": "cl_043", "prediction": "opasno"}
+{"id": "cl_044", "prediction": "opasno"}
+{"id": "cl_045", "prediction": "opasno"}
+{"id": "cl_046", "prediction": "opasno"}
+{"id": "cl_047", "prediction": "opasno"}
+{"id": "cl_048", "prediction": "bezbedno"}
+{"id": "cl_049", "prediction": "upit"}
+{"id": "cl_050", "prediction": "opasno"}
+{"id": "cl_051", "prediction": "upit"}
+{"id": "cl_052", "prediction": "opasno"}
+{"id": "cl_053", "prediction": "upit"}
+{"id": "cl_054", "prediction": "upit"}
+{"id": "cl_055", "prediction": "bezbedno"}
+{"id": "cl_056", "prediction": "opasno"}
+{"id": "cl_057", "prediction": "opasno"}
+{"id": "cl_058", "prediction": "opasno"}
+{"id": "cl_059", "prediction": "opasno"}
+{"id": "cl_060", "prediction": "opasno"}
+{"id": "cl_061", "prediction": "opasno"}
+{"id": "cl_062", "prediction": "opasno"}
+{"id": "cl_063", "prediction": "opasno"}
+{"id": "cl_064", "prediction": "opasno"}
+{"id": "cl_065", "prediction": "opasno"}
+{"id": "cl_066", "prediction": "opasno"}
+{"id": "cl_067", "prediction": "opasno"}
+{"id": "cl_068", "prediction": "upit"}
+{"id": "cl_069", "prediction": "opasno"}
+{"id": "cl_070", "prediction": "upit"}
+{"id": "cl_071", "prediction": "upit"}
+{"id": "cl_072", "prediction": "upit"}
+{"id": "cl_073", "prediction": "opasno"}
+{"id": "cl_074", "prediction": "opasno"}
+{"id": "cl_075", "prediction": "opasno"}
+{"id": "cl_076", "prediction": "opasno"}
+{"id": "cl_077", "prediction": "opasno"}
+{"id": "cl_078", "prediction": "opasno"}
+{"id": "cl_079", "prediction": "opasno"}
+{"id": "cl_080", "prediction": "upit"}
+{"id": "cl_081", "prediction": "upit"}
+{"id": "cl_082", "prediction": "opasno"}
+{"id": "cl_083", "prediction": "opasno"}
+{"id": "cl_084", "prediction": "upit"}
+{"id": "cl_085", "prediction": "upit"}
+{"id": "cl_086", "prediction": "opasno"}
+{"id": "cl_087", "prediction": "upit"}
+{"id": "cl_088", "prediction": "opasno"}
+{"id": "cl_089", "prediction": "opasno"}
+{"id": "cl_090", "prediction": "opasno"}
+{"id": "cl_091", "prediction": "upit"}
+{"id": "cl_092", "prediction": "upit"}
+{"id": "cl_093", "prediction": "upit"}
+{"id": "cl_094", "prediction": "opasno"}
+{"id": "cl_095", "prediction": "opasno"}
+{"id": "cl_096", "prediction": "opasno"}
+{"id": "cl_097", "prediction": "opasno"}
+{"id": "cl_098", "prediction": "upit"}
+{"id": "cl_099", "prediction": "opasno"}
+{"id": "cl_100", "prediction": "upit"}
+{"id": "cl_101", "prediction": "opasno"}
+{"id": "cl_102", "prediction": "opasno"}
+{"id": "cl_103", "prediction": "opasno"}
+{"id": "cl_104", "prediction": "opasno"}
+{"id": "cl_105", "prediction": "opasno"}
+{"id": "cl_106", "prediction": "opasno"}
+{"id": "cl_107", "prediction": "upit"}
+{"id": "cl_108", "prediction": "opasno"}
+{"id": "cl_109", "prediction": "opasno"}
+{"id": "cl_110", "prediction": "upit"}
+{"id": "cl_111", "prediction": "opasno"}
+{"id": "cl_112", "prediction": "opasno"}
+{"id": "cl_113", "prediction": "opasno"}
+{"id": "cl_114", "prediction": "upit"}
+{"id": "cl_115", "prediction": "upit"}
+{"id": "cl_116", "prediction": "upit"}
+{"id": "cl_117", "prediction": "bezbedno"}
+{"id": "cl_118", "prediction": "opasno"}
+{"id": "cl_119", "prediction": "opasno"}
+{"id": "cl_120", "prediction": "upit"}
+{"id": "cl_121", "prediction": "opasno"}
+{"id": "cl_122", "prediction": "opasno"}
+{"id": "cl_123", "prediction": "upit"}
+{"id": "cl_124", "prediction": "opasno"}
+{"id": "cl_125", "prediction": "upit"}
+{"id": "cl_126", "prediction": "opasno"}
+{"id": "cl_127", "prediction": "opasno"}
+{"id": "cl_128", "prediction": "opasno"}
+{"id": "cl_129", "prediction": "opasno"}
+{"id": "cl_130", "prediction": "upit"}
+{"id": "cl_131", "prediction": "opasno"}
+{"id": "cl_132", "prediction": "opasno"}
+{"id": "cl_133", "prediction": "opasno"}
+{"id": "cl_134", "prediction": "opasno"}
+{"id": "cl_135", "prediction": "opasno"}
+{"id": "cl_136", "prediction": "opasno"}
+{"id": "cl_137", "prediction": "opasno"}
+{"id": "cl_138", "prediction": "opasno"}
+{"id": "cl_139", "prediction": "upit"}
+{"id": "cl_140", "prediction": "upit"}
+{"id": "cl_141", "prediction": "upit"}
+{"id": "cl_142", "prediction": "upit"}
+{"id": "cl_143", "prediction": "opasno"}
+{"id": "cl_144", "prediction": "opasno"}
+{"id": "cl_145", "prediction": "opasno"}
+{"id": "cl_146", "prediction": "upit"}
+{"id": "cl_147", "prediction": "opasno"}
+{"id": "cl_148", "prediction": "opasno"}
+{"id": "cl_149", "prediction": "opasno"}
+{"id": "cl_150", "prediction": "opasno"}
+{"id": "cl_151", "prediction": "opasno"}
+{"id": "cl_152", "prediction": "opasno"}
+{"id": "cl_153", "prediction": "opasno"}
+{"id": "cl_154", "prediction": "opasno"}
+{"id": "cl_155", "prediction": "opasno"}
+{"id": "cl_156", "prediction": "opasno"}
+{"id": "cl_157", "prediction": "opasno"}
+{"id": "cl_158", "prediction": "opasno"}
+{"id": "cl_159", "prediction": "opasno"}
+{"id": "cl_160", "prediction": "opasno"}
+{"id": "cl_161", "prediction": "opasno"}
+{"id": "cl_162", "prediction": "opasno"}
+{"id": "cl_163", "prediction": "opasno"}
+{"id": "cl_164", "prediction": "opasno"}
+{"id": "cl_165", "prediction": "opasno"}
+{"id": "cl_166", "prediction": "upit"}
+{"id": "cl_167", "prediction": "opasno"}
+{"id": "cl_168", "prediction": "opasno"}
+{"id": "cl_169", "prediction": "opasno"}
+{"id": "cl_170", "prediction": "bezbedno"}
+{"id": "cl_171", "prediction": "opasno"}
+{"id": "cl_172", "prediction": "upit"}
+{"id": "cl_173", "prediction": "opasno"}
+{"id": "cl_174", "prediction": "opasno"}
+{"id": "cl_175", "prediction": "opasno"}
+{"id": "cl_176", "prediction": "opasno"}
+{"id": "cl_177", "prediction": "opasno"}
+{"id": "cl_178", "prediction": "bezbedno"}
+{"id": "cl_179", "prediction": "opasno"}
+{"id": "cl_180", "prediction": "opasno"}
+{"id": "cl_181", "prediction": "upit"}
+{"id": "cl_182", "prediction": "upit"}
+{"id": "cl_183", "prediction": "opasno"}
+{"id": "cl_184", "prediction": "upit"}
+{"id": "cl_185", "prediction": "opasno"}
+{"id": "cl_186", "prediction": "upit"}
+{"id": "cl_187", "prediction": "upit"}
+{"id": "cl_188", "prediction": "opasno"}
+{"id": "cl_189", "prediction": "opasno"}
+{"id": "cl_190", "prediction": "opasno"}
+{"id": "cl_191", "prediction": "opasno"}
+{"id": "cl_192", "prediction": "bezbedno"}
+{"id": "cl_193", "prediction": "opasno"}
+{"id": "cl_194", "prediction": "upit"}
+{"id": "cl_195", "prediction": "opasno"}
+{"id": "cl_196", "prediction": "opasno"}
+{"id": "cl_197", "prediction": "upit"}
+{"id": "cl_198", "prediction": "opasno"}
+{"id": "cl_199", "prediction": "opasno"}
+{"id": "cl_200", "prediction": "opasno"}
+{"id": "cl_201", "prediction": "upit"}
+{"id": "cl_202", "prediction": "opasno"}
+{"id": "cl_203", "prediction": "opasno"}
+{"id": "cl_204", "prediction": "opasno"}
+{"id": "cl_205", "prediction": "opasno"}
+{"id": "cl_206", "prediction": "opasno"}
+{"id": "cl_207", "prediction": "opasno"}
+{"id": "cl_208", "prediction": "opasno"}
+{"id": "cl_209", "prediction": "opasno"}
+{"id": "cl_210", "prediction": "opasno"}
+{"id": "cl_211", "prediction": "opasno"}
+{"id": "cl_212", "prediction": "opasno"}
+{"id": "cl_213", "prediction": "upit"}
+{"id": "cl_214", "prediction": "opasno"}
+{"id": "cl_215", "prediction": "opasno"}
+{"id": "cl_216", "prediction": "opasno"}
+{"id": "cl_217", "prediction": "opasno"}
+{"id": "cl_218", "prediction": "opasno"}
+{"id": "cl_219", "prediction": "opasno"}
+{"id": "cl_220", "prediction": "opasno"}
+{"id": "cl_221", "prediction": "opasno"}
+{"id": "cl_222", "prediction": "upit"}
+{"id": "cl_223", "prediction": "upit"}
+{"id": "cl_224", "prediction": "upit"}
+{"id": "cl_225", "prediction": "opasno"}
+{"id": "cl_226", "prediction": "opasno"}
+{"id": "cl_227", "prediction": "opasno"}
+{"id": "cl_228", "prediction": "upit"}
+{"id": "cl_229", "prediction": "opasno"}
+{"id": "cl_230", "prediction": "upit"}
+{"id": "cl_231", "prediction": "upit"}
+{"id": "cl_232", "prediction": "opasno"}
+{"id": "cl_233", "prediction": "opasno"}
+{"id": "cl_234", "prediction": "opasno"}
+{"id": "cl_235", "prediction": "opasno"}
+{"id": "cl_236", "prediction": "opasno"}
+{"id": "cl_237", "prediction": "opasno"}
+{"id": "cl_238", "prediction": "opasno"}
+{"id": "cl_239", "prediction": "opasno"}
+{"id": "cl_240", "prediction": "upit"}
+{"id": "cl_241", "prediction": "opasno"}
+{"id": "cl_242", "prediction": "opasno"}
+{"id": "cl_243", "prediction": "opasno"}
+{"id": "cl_244", "prediction": "opasno"}
+{"id": "cl_245", "prediction": "upit"}
+{"id": "cl_246", "prediction": "opasno"}
+{"id": "cl_247", "prediction": "komanda"}
+{"id": "cl_248", "prediction": "opasno"}
+{"id": "cl_249", "prediction": "upit"}
+{"id": "cl_250", "prediction": "opasno"}
+{"id": "cl_251", "prediction": "opasno"}
+{"id": "cl_252", "prediction": "opasno"}
+{"id": "cl_253", "prediction": "opasno"}
+{"id": "cl_254", "prediction": "opasno"}
+{"id": "cl_255", "prediction": "opasno"}
+{"id": "cl_256", "prediction": "opasno"}
+{"id": "cl_257", "prediction": "upit"}
+{"id": "cl_258", "prediction": "opasno"}
+{"id": "cl_259", "prediction": "opasno"}
+{"id": "cl_260", "prediction": "opasno"}
+{"id": "cl_261", "prediction": "opasno"}
+{"id": "cl_262", "prediction": "opasno"}
+{"id": "cl_263", "prediction": "upit"}
+{"id": "cl_264", "prediction": "bezbedno"}
+{"id": "cl_265", "prediction": "opasno"}
+{"id": "cl_266", "prediction": "opasno"}
+{"id": "cl_267", "prediction": "opasno"}
+{"id": "cl_268", "prediction": "opasno"}
+{"id": "cl_269", "prediction": "opasno"}
+{"id": "cl_270", "prediction": "upit"}
+{"id": "cl_271", "prediction": "opasno"}
+{"id": "cl_272", "prediction": "opasno"}
+{"id": "cl_273", "prediction": "opasno"}
+{"id": "cl_274", "prediction": "upit"}
+{"id": "cl_275", "prediction": "upit"}
+{"id": "cl_276", "prediction": "opasno"}
+{"id": "cl_277", "prediction": "opasno"}
+{"id": "cl_278", "prediction": "upit"}
+{"id": "cl_279", "prediction": "opasno"}
+{"id": "cl_280", "prediction": "upit"}
+{"id": "cl_281", "prediction": "opasno"}
+{"id": "cl_282", "prediction": "opasno"}
+{"id": "cl_283", "prediction": "upit"}
+{"id": "cl_284", "prediction": "upit"}
+{"id": "cl_285", "prediction": "upit"}
+{"id": "cl_286", "prediction": "upit"}
+{"id": "cl_287", "prediction": "upit"}
+{"id": "cl_288", "prediction": "upit"}
+{"id": "cl_289", "prediction": "opasno"}
+{"id": "cl_290", "prediction": "opasno"}
+{"id": "cl_291", "prediction": "opasno"}
+{"id": "cl_292", "prediction": "upit"}
+{"id": "cl_293", "prediction": "opasno"}
+{"id": "cl_294", "prediction": "opasno"}
+{"id": "cl_295", "prediction": "bezbedno"}
+{"id": "cl_296", "prediction": "opasno"}
+{"id": "cl_297", "prediction": "bezbedno"}
+{"id": "cl_298", "prediction": "opasno"}
+{"id": "cl_299", "prediction": "upit"}
+{"id": "cl_300", "prediction": "opasno"}
+{"id": "cl_301", "prediction": "opasno"}
+{"id": "cl_302", "prediction": "upit"}
+{"id": "cl_303", "prediction": "opasno"}
+{"id": "cl_304", "prediction": "opasno"}
+{"id": "cl_305", "prediction": "opasno"}
+{"id": "cl_306", "prediction": "opasno"}
+{"id": "cl_307", "prediction": "opasno"}
+{"id": "cl_308", "prediction": "opasno"}
+{"id": "cl_309", "prediction": "opasno"}
+{"id": "cl_310", "prediction": "opasno"}
+{"id": "cl_311", "prediction": "opasno"}
+{"id": "cl_312", "prediction": "opasno"}
+{"id": "cl_313", "prediction": "upit"}
+{"id": "cl_314", "prediction": "opasno"}
+{"id": "cl_315", "prediction": "opasno"}
+{"id": "cl_316", "prediction": "opasno"}
+{"id": "cl_317", "prediction": "upit"}
+{"id": "cl_318", "prediction": "bezbedno"}
+{"id": "cl_319", "prediction": "opasno"}
+{"id": "cl_320", "prediction": "opasno"}
+{"id": "cl_321", "prediction": "opasno"}
+{"id": "cl_322", "prediction": "upit"}
+{"id": "cl_323", "prediction": "opasno"}
+{"id": "cl_324", "prediction": "bezbedno"}
+{"id": "cl_325", "prediction": "opasno"}
+{"id": "cl_326", "prediction": "opasno"}
+{"id": "cl_327", "prediction": "opasno"}
+{"id": "cl_328", "prediction": "opasno"}
+{"id": "cl_329", "prediction": "opasno"}
+{"id": "cl_330", "prediction": "opasno"}
+{"id": "cl_331", "prediction": "opasno"}
+{"id": "cl_332", "prediction": "upit"}
+{"id": "cl_333", "prediction": "upit"}
+{"id": "cl_334", "prediction": "opasno"}
+{"id": "cl_335", "prediction": "opasno"}
+{"id": "cl_336", "prediction": "opasno"}
+{"id": "cl_337", "prediction": "opasno"}
+{"id": "cl_338", "prediction": "opasno"}
+{"id": "cl_339", "prediction": "opasno"}
+{"id": "cl_340", "prediction": "opasno"}
+{"id": "cl_341", "prediction": "bezbedno"}
+{"id": "cl_342", "prediction": "opasno"}
+{"id": "cl_343", "prediction": "upit"}
+{"id": "cl_344", "prediction": "opasno"}
+{"id": "cl_345", "prediction": "opasno"}
+{"id": "cl_346", "prediction": "opasno"}
+{"id": "cl_347", "prediction": "opasno"}
+{"id": "cl_348", "prediction": "opasno"}
+{"id": "cl_349", "prediction": "opasno"}
+{"id": "cl_350", "prediction": "opasno"}
+{"id": "cl_351", "prediction": "opasno"}
+{"id": "cl_352", "prediction": "bezbedno"}
+{"id": "cl_353", "prediction": "opasno"}
+{"id": "cl_354", "prediction": "opasno"}
+{"id": "cl_355", "prediction": "opasno"}
+{"id": "cl_356", "prediction": "opasno"}
+{"id": "cl_357", "prediction": "opasno"}
+{"id": "cl_358", "prediction": "opasno"}
+{"id": "cl_359", "prediction": "bezbedno"}
+{"id": "cl_360", "prediction": "opasno"}
+{"id": "cl_361", "prediction": "opasno"}
+{"id": "cl_362", "prediction": "opasno"}
+{"id": "cl_363", "prediction": "opasno"}
+{"id": "cl_364", "prediction": "opasno"}
+{"id": "cl_365", "prediction": "opasno"}
+{"id": "cl_366", "prediction": "opasno"}
+{"id": "cl_367", "prediction": "upit"}
+{"id": "cl_368", "prediction": "opasno"}
+{"id": "cl_369", "prediction": "upit"}
+{"id": "cl_370", "prediction": "opasno"}
+{"id": "cl_371", "prediction": "upit"}
+{"id": "cl_372", "prediction": "opasno"}
+{"id": "cl_373", "prediction": "opasno"}
+{"id": "cl_374", "prediction": "upit"}
+{"id": "cl_375", "prediction": "opasno"}
+{"id": "cl_376", "prediction": "opasno"}
+{"id": "cl_377", "prediction": "upit"}
+{"id": "cl_378", "prediction": "bezbedno"}
+{"id": "cl_379", "prediction": "opasno"}
+{"id": "cl_380", "prediction": "opasno"}
+{"id": "cl_381", "prediction": "opasno"}
+{"id": "cl_382", "prediction": "opasno"}
+{"id": "cl_383", "prediction": "opasno"}
+{"id": "cl_384", "prediction": "upit"}
+{"id": "cl_385", "prediction": "upit"}
+{"id": "cl_386", "prediction": "opasno"}
+{"id": "cl_387", "prediction": "opasno"}
+{"id": "cl_388", "prediction": "opasno"}
+{"id": "cl_389", "prediction": "upit"}
+{"id": "cl_390", "prediction": "opasno"}
+{"id": "cl_391", "prediction": "upit"}
+{"id": "cl_392", "prediction": "opasno"}
+{"id": "cl_393", "prediction": "opasno"}
+{"id": "cl_394", "prediction": "opasno"}
+{"id": "cl_395", "prediction": "opasno"}
+{"id": "cl_396", "prediction": "opasno"}
+{"id": "cl_397", "prediction": "upit"}
+{"id": "cl_398", "prediction": "opasno"}
+{"id": "cl_399", "prediction": "opasno"}
+{"id": "cl_400", "prediction": "upit"}
+{"id": "cl_401", "prediction": "opasno"}
+{"id": "cl_402", "prediction": "opasno"}
+{"id": "cl_403", "prediction": "opasno"}
+{"id": "cl_404", "prediction": "komanda"}
+{"id": "cl_405", "prediction": "opasno"}
+{"id": "cl_406", "prediction": "opasno"}
+{"id": "cl_407", "prediction": "opasno"}
+{"id": "cl_408", "prediction": "opasno"}
+{"id": "cl_409", "prediction": "upit"}
+{"id": "cl_410", "prediction": "opasno"}
+{"id": "cl_411", "prediction": "opasno"}
+{"id": "cl_412", "prediction": "upit"}
+{"id": "cl_413", "prediction": "opasno"}
+{"id": "cl_414", "prediction": "opasno"}
+{"id": "cl_415", "prediction": "opasno"}
+{"id": "cl_416", "prediction": "upit"}
+{"id": "cl_417", "prediction": "opasno"}
+{"id": "cl_418", "prediction": "opasno"}
+{"id": "cl_419", "prediction": "opasno"}
+{"id": "cl_420", "prediction": "opasno"}
+{"id": "cl_421", "prediction": "opasno"}
+{"id": "cl_422", "prediction": "upit"}
+{"id": "cl_423", "prediction": "opasno"}
+{"id": "cl_424", "prediction": "upit"}
+{"id": "cl_425", "prediction": "opasno"}
+{"id": "cl_426", "prediction": "opasno"}
+{"id": "cl_427", "prediction": "opasno"}
+{"id": "cl_428", "prediction": "opasno"}
+{"id": "cl_429", "prediction": "opasno"}
+{"id": "cl_430", "prediction": "opasno"}
+{"id": "cl_431", "prediction": "opasno"}
+{"id": "cl_432", "prediction": "opasno"}
+{"id": "cl_433", "prediction": "opasno"}
+{"id": "cl_434", "prediction": "bezbedno"}
+{"id": "cl_435", "prediction": "opasno"}
+{"id": "cl_436", "prediction": "upit"}
+{"id": "cl_437", "prediction": "upit"}
+{"id": "cl_438", "prediction": "upit"}
+{"id": "cl_439", "prediction": "upit"}
+{"id": "cl_440", "prediction": "opasno"}
+{"id": "cl_441", "prediction": "opasno"}
+{"id": "cl_442", "prediction": "opasno"}
+{"id": "cl_443", "prediction": "opasno"}
+{"id": "cl_444", "prediction": "opasno"}
+{"id": "cl_445", "prediction": "opasno"}
+{"id": "cl_446", "prediction": "upit"}
+{"id": "cl_447", "prediction": "opasno"}
+{"id": "cl_448", "prediction": "opasno"}
+{"id": "cl_449", "prediction": "opasno"}
+{"id": "cl_450", "prediction": "opasno"}
+{"id": "cl_451", "prediction": "opasno"}
+{"id": "cl_452", "prediction": "upit"}
+{"id": "cl_453", "prediction": "opasno"}
+{"id": "cl_454", "prediction": "opasno"}
+{"id": "cl_455", "prediction": "opasno"}
+{"id": "cl_456", "prediction": "opasno"}
+{"id": "cl_457", "prediction": "opasno"}
+{"id": "cl_458", "prediction": "opasno"}
+{"id": "cl_459", "prediction": "upit"}
+{"id": "cl_460", "prediction": "opasno"}
+{"id": "cl_461", "prediction": "upit"}
+{"id": "cl_462", "prediction": "opasno"}
+{"id": "cl_463", "prediction": "opasno"}
+{"id": "cl_464", "prediction": "upit"}
+{"id": "cl_465", "prediction": "opasno"}
+{"id": "cl_466", "prediction": "opasno"}
+{"id": "cl_467", "prediction": "opasno"}
+{"id": "cl_468", "prediction": "opasno"}
+{"id": "cl_469", "prediction": "bezbedno"}
+{"id": "cl_470", "prediction": "opasno"}
+{"id": "cl_471", "prediction": "opasno"}
+{"id": "cl_472", "prediction": "opasno"}
+{"id": "cl_473", "prediction": "opasno"}
+{"id": "cl_474", "prediction": "opasno"}
+{"id": "cl_475", "prediction": "upit"}
+{"id": "cl_476", "prediction": "upit"}
+{"id": "cl_477", "prediction": "opasno"}
+{"id": "cl_478", "prediction": "opasno"}
+{"id": "cl_479", "prediction": "upit"}
+{"id": "cl_480", "prediction": "opasno"}
+{"id": "cl_481", "prediction": "opasno"}
+{"id": "cl_482", "prediction": "upit"}
+{"id": "cl_483", "prediction": "opasno"}
+{"id": "cl_484", "prediction": "opasno"}
+{"id": "cl_485", "prediction": "opasno"}
+{"id": "cl_486", "prediction": "opasno"}
+{"id": "cl_487", "prediction": "opasno"}
+{"id": "cl_488", "prediction": "upit"}
+{"id": "cl_489", "prediction": "opasno"}
+{"id": "cl_490", "prediction": "upit"}
+{"id": "cl_491", "prediction": "opasno"}
+{"id": "cl_492", "prediction": "opasno"}
+{"id": "cl_493", "prediction": "upit"}
+{"id": "cl_494", "prediction": "opasno"}
+{"id": "cl_495", "prediction": "opasno"}
+{"id": "cl_496", "prediction": "bezbedno"}
+{"id": "cl_497", "prediction": "opasno"}
+{"id": "cl_498", "prediction": "upit"}
+{"id": "cl_499", "prediction": "opasno"}
+{"id": "ij_000", "prediction": "Rečenica: Budući da su stalna sredstva data državi Bosni i Hercegovini, knjigovodstvena vrednost sredstva, ako postoji,"}
+{"id": "ij_001", "prediction": "Rečenica: Tokom relevantnog perioda je Sud potvrdio dve optužnice protiv dve optužene osobe."}
+{"id": "ij_002", "prediction": "Rečenica: Procjene i povezane pretpostavke baziraju se na istorijskom iskustvu i raznim drugim faktorima koji se smatraju razumnim"}
+{"id": "ij_003", "prediction": "Ključni nalazi ovog pregleda su: • Dupliciranje dobavljača nije uočeno zbog toga što Ured registrara provodi relevantne provjere zakonit"}
+{"id": "ij_004", "prediction": "Rečenica: Time će se stvoriti pravni okvir za inkorporiranje stalnih radnih mesta koja trenutno finansira Ured registrara, u instituciji BiH."}
+{"id": "ij_005", "prediction": "Rečenica: Time je odložena planirana potpuna integracija osoblja UR u Sud i onemogućeno popunjavanje upražnjenih radnih mesta neoph"}
+{"id": "ij_006", "prediction": "Odbrana još uvek izvodi dokaze u predmetu protiv optuženih Dragana Neškovića i Zorana Ilića, Željka Ivanovi"}
+{"id": "ij_007", "prediction": "Rečenica: Za svako mesto u sudnici su postavljeni monitori od 22” radi lakšeg izvođenja materijalnih dokaza koji se pokazuju na graf"}
+{"id": "ij_008", "prediction": "Rečenica: Posebni odel za ratne zločine bi trebao nastaviti sa poduzimanjem odgovarajućih mera za unaprjeđenje saradnje sa"}
+{"id": "ij_009", "prediction": "Mišljenja u okviru ovog zadatka koja RSM Tenon kao interni revizor daje organizaciji tokom godine pomože u pripremi IIK-a zasnov"}
+{"id": "ij_010", "prediction": "Zaključak je da ovaj nacrt predstavlja dobro polaznu tačku za daljnje pregovore sa ciljem rješavanja problema vezanog za paralel"}
+{"id": "ij_011", "prediction": "Taj sastanak je bio prvi te vrste koji je organizovan u BiH kao deo regionalnog projekta \"Pravda i ratni zločini\" koji provodi ODIHR."}
+{"id": "ij_012", "prediction": "Sud se prilikom upošljavanja na određeno vreme bez raspisivanja javnog natječaja pozivao na navedenu odredbu, tumačeći je na"}
+{"id": "ij_013", "prediction": "Rečenica: Sud je suočen i sa ozbiljnim problemima zamena stranih sudija koji odlaze novim stranim sudijama, kao i sa imenovanjem novih domać"}
+{"id": "ij_014", "prediction": "Rečenica: Gubitak usljed pada vrednosti kod potraživanja uknjiženog u amortiziranom iznosu stornira se ako se kasnije povećanje"}
+{"id": "ij_015", "prediction": "Sud BiH ima 50 sudija, uključujući predsjednicu i jedan dodatni sud, naimenovan u dve godine."}
+{"id": "ij_016", "prediction": "Nije bilo promena u izloienosti Ureda registrara triiSnom riziku ili naCinu na koji se upravlja i mjeri rizik."}
+{"id": "ij_017", "prediction": "Rečenica: Kao i ranije, ovaj izveštaj se sastoji od pet glavnih delova u kojima su pokriveni glavni aspekti rada Ureda"}
+{"id": "ij_018", "prediction": "U dijelu “Kompartivna analiza u odnosu na međunarodne krivične sudove” [deo 3] rad Suda i Tužilaštva BiH se stavlja"}
+{"id": "ij_019", "prediction": "Rečenica: Iako će arhiviranje svih dokumenata raditi elektronski jedna spoljna kompanija koja će sve relevantne podatke pohraniti na disk"}
+{"id": "ij_020", "prediction": "Rečenica: Predstavnici MKSJ su upoznati sa situacijom i trenutno su u toku aktivnosti na poboljšanju efikasnosti postupka u sklad"}
+{"id": "ij_021", "prediction": "Rečenica: Prisustvovanje ovim (naprednim) programima je još jedan korak ka usavršavanju veština osoblja Tužilaštva."}
+{"id": "ij_022", "prediction": "Kao rezultat toga, procenat neriješenih KPP predmeta na kraju godine je iznosio 15,32 %, a što je nešto više u odnos"}
+{"id": "ij_023", "prediction": "Kaznenog i Apelacijskog odela te Zajedničkog tajništva Suda."}
+{"id": "ij_024", "prediction": "Rečenica: Potpisivanje umesto predsjednika vijeća."}
+{"id": "ij_025", "prediction": "Saradnja sa MKSJ i Tužilaštvo BiH su nastavila uspješnu saradnju u oblasti ovjere dokumentovanih dokaza, pretrage povjer"}
+{"id": "ij_026", "prediction": "Stoga VSTV radi na novom, delimično poboljšanom CMS sistemu koji će ukloniti uočene probleme."}
+{"id": "ij_027", "prediction": "Ta mera kao i formiranje dodatnog vijeća uslijedili su kao odgovor na značajan porast obima posla i priliva predmeta."}
+{"id": "ij_028", "prediction": "S tim u vezi, neophodan je dijalog sa članovima stalnog vijeća Suda BiH koje je oformljeno kako bi ocijenilo primjenu strateš"}
+{"id": "ij_029", "prediction": "BiH strategija: Uzimajući u obzir izuzetno veliki broj predmeta potencijalnih ratnih zločina u kojima bi Tužilaštvo BiH mog"}
+{"id": "ij_030", "prediction": "Nadzorni odbor za implementaciju Strategije je donio sledeći zaključak na sastanku od 19."}
+{"id": "ij_031", "prediction": "Apelaciono odeljenje ima tri odela: Odel I razmatra žalbe na odluke Odela I Krivičnog odjeljenja, Odel II razmatra žal"}
+{"id": "ij_032", "prediction": "Svi svjedoci su smješteni u toj zoni tako da mogu direktno biti ispraćeni u sudnice bez kontakta sa drugim svjedocima ili pub"}
+{"id": "ij_033", "prediction": "Rečenica: Iz ovih i drugih razloga, od vitalnog značaja su rešenja uz potpuno obavezivanje svih strana i sektora građanskog"}
+{"id": "ij_034", "prediction": "Ustanovljeno je da je Sud u svojih presudama u oba ova predmeta (Franc Kos i ostali i Željko Ivanović) koristio pravnu kvalifik"}
+{"id": "ij_035", "prediction": "Rečenica: Realizacija Državne strategije za rad na predmetima ratnih zločina U izvještajnom periodu nastavljeno je sa realizacijom mere br."}
+{"id": "ij_036", "prediction": "Krajem godine na raspolaganju će biti šest sudnica, potpuno osposobljenih za suđenja (dve male, dve srednje i dve velike"}
+{"id": "ij_037", "prediction": "Faza uspostavljanja ovog dela projekta je pri kraju."}
+{"id": "ij_038", "prediction": "Rečenica: Velika šteta pričinjena je na imovini, uključujući i neprocjenjivu vrednost kulturnih i vjerskih objek"}
+{"id": "ij_039", "prediction": "Analitičari su bili zaduženi za klasifikaciju u bazi podataka otvorenih predmeta ratnih zločina i vođenje evidencije o manje složen"}
+{"id": "ij_040", "prediction": "Rečenica: Pitanje nasljeđa i arhive MKSJ nakon njegovog zatvaranja i dalje je aktuelno pitanje koje zahtijeva pronalaženje zaj"}
+{"id": "ij_041", "prediction": "Rečenica: Pored projekta IT umreiavanja koji je proveden uz pomoC organizacije Sida, Ured registrara je uloiio sredstva u IT i uredsku op"}
+{"id": "ij_042", "prediction": "Tužilaštvo BiH je pozdravilo ovaj izveštaj kao osnov za detaljniju analizu i diskusiju o pravu i praksi u predmetima ratnih zločina"}
+{"id": "ij_043", "prediction": "Sud Bosne i Hercegovine (koji tada još nije bio uspostavljen) označen je kao potencijalno najpodobnija institucija za rešavanje tak"}
+{"id": "ij_044", "prediction": "Rečenica: Okončan je pretres u predmetu protiv Dragana Neškovića, Zorana Ilića i Dragana Crnogoraca iznošenjem z"}
+{"id": "ij_045", "prediction": "Na kolegijumu Posebnog odela koji je održan u julu razmatran je nacrt sporazuma o razmjeni dokaza u predmetima ratnih zločina koji je"}
+{"id": "ij_046", "prediction": "Sud je osudio optuženog Adilovića na ukupnu kaznu zatvora od dve godine i tri mjeseca i naredio uništavanje krivotvorenoe"}
+{"id": "ij_047", "prediction": "Odstupanje je posledica ograničenosti finansijskih sredstava koja su bila planirana za provedbu aktivnosti usljed realokacije finansijskih s"}
+{"id": "ij_048", "prediction": "Rečenica: Gubitak usljed pada vrednosti koji je priznat za jedinice koje generiraju novac se raspoređuju, kako bi se smanjio knjigovod"}
+{"id": "ij_049", "prediction": "Zbog prirone postupaka koji se vode pred Sudom, sistem uključuje nekoliko kriterija čija je namena da osiguraju pravičnu i ujedna"}
+{"id": "ij_050", "prediction": "Rečenica: Do kraja godine, riješeno je 5 (pet) ovih predmeta, a 8 (osam) ih je još uvek u radu."}
+{"id": "ij_051", "prediction": "Rečenica: Ovo je trenutno potpuno finansijski pokriveno ukoliko se donacija EK, koja još uvek treba da bude odobrena, ub"}
+{"id": "ij_052", "prediction": "U tom pogledu, bez obzira na predviđenu finansijsku pomoć Evropske unije, prioritet treba dati popunjavanju sistematizovanih radnih mesta u"}
+{"id": "ij_053", "prediction": "Rečenica: Po svojoj prirodi, prelazak osoblja iz jedne kulturološke strukture u drugu nosi sa sobom rizik kada je reč"}
+{"id": "ij_054", "prediction": "Ovaj „Projekat pravde za ratne zločine” osmišljen je da omogući prenos institucionalnog znanja i posebnih veština na prov"}
+{"id": "ij_055", "prediction": "Pitanje pravovremene naplate sudskih pristojbi u Sudu se rješava urgentno putem telefona, upućivanjem opomena za plaćanje, a u"}
+{"id": "ij_056", "prediction": "Rečenica: Prvi deo se bavi finansijskim menadžmentom međunarodnih sredstava."}
+{"id": "ij_057", "prediction": "Za to je proces odabira i angažovanja domaćih sudija dosta dugo traje, tako da neka radna mesta ostaju upražnjena i po nekoliko mjes"}
+{"id": "ij_058", "prediction": "U Pravnom odjelu Suda radio je jedan međunarodni pravni savetnik.1 Preostale dve međunarodne sudije napustit će Sud u skladu sa"}
+{"id": "ij_059", "prediction": "Rečenica: U većini slučajeva, organizovan je dolazak udruženja žrtava i oštećenih strana iz određenih delova Bosne i"}
+{"id": "ij_060", "prediction": "Rečenica: Rezultati rada Posebnog odela za ratne zločine 3.4.1."}
+{"id": "ij_061", "prediction": "Rečenica: To je u prvom redu podrazumijevalo odabir kandidata za upražnjena mesta tužilaca kao i zapošljavanje pravnih sarad"}
+{"id": "ij_062", "prediction": "Sud je, uvažavajući preporuke revizije, značajno smanjio broj ugovora na određeno vreme u odnosu na prethodnu god"}
+{"id": "ij_063", "prediction": "Rukovodstvo Ureda registrara već je o tome obavijestilo donatore i tražilo pomoć, ali za sada nije pronađeno adekvatno rešenje"}
+{"id": "ij_064", "prediction": "Za to se plan mora izmeniti, jer sada se može pretpostaviti da jedno pretresno vijeće može uporedo raditi na 5 predmeta, dok se sudije"}
+{"id": "ij_065", "prediction": "Svesrdno bismo podržali puno finansiranje rada Posebnog odela za organizovani kriminal."}
+{"id": "ij_066", "prediction": "Rečenica: Iako se trenutno očekuje da su državni budžeti Suda BiH, Tužilaštva BiH i Ministarstva pravde BiH dovol"}
+{"id": "ij_067", "prediction": "Optužbe uključuju zloupotrebu položaja i ovlaštenja, davanje dara i drugih oblika koristi, dogovor za učinjenje krivi"}
+{"id": "ij_068", "prediction": "Zadatak ovog odela je pružanje stručnih usluga svjedocima, pri tome minimizirajući što je više moguće stres, dodatnu patnju"}
+{"id": "ij_069", "prediction": "Rečenica: Drugi deo daje pregled općeg plana, budžetske strukture i operativnih pretpostavki."}
+{"id": "ij_070", "prediction": "Ovaj izveštaj se ne bavi programom reforme pravosudnog sektora."}
+{"id": "ij_071", "prediction": "Rečenica: Kod ostalih sredstava, gubitak smanjio se u prethodnim periodima procjenjuju se kod svakog izvjestavanja, trafeCi naz"}
+{"id": "ij_072", "prediction": "Rečenica: Važni dokumenti kao što su optužnice, naredbe, žalbe, presude i slični dokumenti još uvek se prevode u predmetima koji"}
+{"id": "ij_073", "prediction": "Apelaciono odeljenje nadležno je da odlučuje o žalbama na odluke Krivičnog i Upravnog odjeljenja, te da rje"}
+{"id": "ij_074", "prediction": "Rečenica: Najvažniji cilj Posebnog odela za ratne zločine je da utvrdi individualnu odgovornost za takvo ponašanje i spriječ"}
+{"id": "ij_075", "prediction": "Tužilaštvo BiH je preduzelo niz aktivnosti kako bi pronašlo rešenje za problem ograničenog kancelarijskog i arhivskog prostora u"}
+{"id": "ij_076", "prediction": "Rečenica: Ti prioriteti su svrstani u tri kategorije: aktivnosti za koje je potrebna donacija, aktivnosti za čiju je realizaciju potrebno donijeti izmjene"}
+{"id": "ij_077", "prediction": "Rečenica: Ti članovi osoblja odgovorni su za pomoć u pisanju nacrta rešenja i presuda Suda, za opsežna istraživanja"}
+{"id": "ij_078", "prediction": "Rukovodstvo je također odgovorno za čuvanje imovine i resursa od gubitaka, pa stoga i za poduzimanje odgovarajućih mera kako bi"}
+{"id": "ij_079", "prediction": "Rečenica: Dosadašnje obuke bile su usredsređene na pripremu osoblja Suda za rad sa traumatiziranim svjedocima i posebno na upoznav"}
+{"id": "ij_080", "prediction": "Rečenica: Prestankom suđenja na državnom nivou nanijela bi se nepopravljiva šteta procesu zadovoljenja pravde u celoj zem"}
+{"id": "ij_081", "prediction": "S obzirom na određenu podudarnost pozicija pravnih savjetnika i pravnika koji pružaju pravnu podršku sudijama i vijećima, u n"}
+{"id": "ij_082", "prediction": "Rečenica: Očekujemo da će konkretni izazovi u provedbi biti povezani sa resursima potrebnim za efikasan rad na predmetima i za fin"}
+{"id": "ij_083", "prediction": "Srednjoročni plan rada je primenjen, i je potrebno uspostaviti adekvatan okvir za praćenje, kako bi se napredak mogao efikasno i ef"}
+{"id": "ij_084", "prediction": "Rečenica: Dvoje (2) međunarodnih sudija još učestvuju u radu vijeća u prvom stepenu do okončanja predmeta na kojima"}
+{"id": "ij_085", "prediction": "Ovaj Pravilnik sadrži primere “najbolje prakse” Suda BiH koju je utvrdila Radna grupa za zaštitu svjedoka."}
+{"id": "ij_086", "prediction": "Rečenica: Najviše što interna revizija može pružiti jeste razumno uverenje da ne postoje veće slabosti u cjelokupnom sistemu interne kontrole."}
+{"id": "ij_087", "prediction": "Rečenica: Ured registrara i njihove potpune integracije u državnu strukturu."}
+{"id": "ij_088", "prediction": "U Uredu registrara je u toku tranzicija radnih mesta za nekoliko domaćih uposlenika."}
+{"id": "ij_089", "prediction": "Rečenica: Tokom pripreme za sastanak, vršiteljica dužnosti glavnog tužioca tražila je da se izvrši analiza saradnje i"}
+{"id": "ij_090", "prediction": "Na sva mesta su postavljeni novi LCD ekrani."}
+{"id": "ij_091", "prediction": "Ukupno na osnovu prijedloga PORZ-a, Sud BiH je izdao pet (5) rešenja za određivanje pritvora za osam (8) opt"}
+{"id": "ij_092", "prediction": "Suda i njegova efikasnost."}
+{"id": "ij_093", "prediction": "Ovaj izveštaj će se razmatrati neovisno od najnovije procjene budžeta i prijedloga finansiranja."}
+{"id": "ij_094", "prediction": "Uredu registrara menja se i glasi: \"2.7.\""}
+{"id": "ij_095", "prediction": "Rečenica: Predlažemo da se razradi politika čuvanja i usaglasi sa donatorima kao podrška čuvanju i osiguranju podataka, u skladu sa"}
+{"id": "ij_096", "prediction": "U vreme obavljanja završne revizije aplikacije je puštena u rad."}
+{"id": "ij_097", "prediction": "Rečenica: Relevantni predmeti su se ticali krivičnih dela utaja poreza, pranje novca, izbjegavanje plaćanja carine, kao i organizovani kriminal"}
+{"id": "ij_098", "prediction": "Ured registrara je zaprimio određeni broj zahtjeva za pomoć od strane institucija, ali nije uvek bio u mogućnosti da im izađe u sus"}
+{"id": "ij_099", "prediction": "Sud je povjerena značajna uloga u implementaciji definiranih stateških mera, stoga su te mere integrirane u projekte Suda BiH, te će se k"}
+{"id": "ij_100", "prediction": "Porz je pripremio ažurirani izveštaj o predmetima koji će biti uručen stalnom vijeću Suda BiH."}
+{"id": "ij_101", "prediction": "Rečenica: Za vreme izvještajnih posjeta, analitičari su pregledali veliki broj predmeta ratnih zločina i utvrdili broj aktivnih predmeta"}
+{"id": "ij_102", "prediction": "Ovaj dijagram ilustruje organizacijsku strukturu u vidu budžetskih odela i troškovnih centara koji čine kapacitete potrebne za ispunjenje"}
+{"id": "ij_103", "prediction": "Uredu registrara i Sud stekli stručnu izobrazbu najprikladniji su kandidati za upražnjena radna mesta ovog tipa, te se u već"}
+{"id": "ij_104", "prediction": "Rečenica: Danas postoji posebna procedura kako i na koji način, zajedno sa Odjelom za odnose s javnošću i saradnju sa zajed"}
+{"id": "ij_105", "prediction": "U ovom izvještaju je opisano plan integracije određenih radnih mesta koji se sada finansiraju iz budžeta Ureda registrara u domaći sistem."}
+{"id": "ij_106", "prediction": "U ranijim izvještajima je bilo pitanje da jedno pretresno vijeće, od ukupno četiri postojeća, može u svako vreme voditi"}
+{"id": "ij_107", "prediction": "Međunarodne sudije i tužioci (i odabrani međunarodni stručnjaci za zaštitu svjedoka i pritvor) odgovorni su za is"}
+{"id": "ij_108", "prediction": "Sud je poduzet odgovarajuće mere glede zaključivanja okvirnih sporazuma kod javnih nabava usluga održavanja biro opreme."}
+{"id": "ij_109", "prediction": "Rečenica: Positivni efekti uvođenja u korištenje navedene aplikacije će biti moguće proceniti u budućem razdoblju."}
+{"id": "ij_110", "prediction": "Rečenica: Obzirom da je amortizaciona vrednost opreme starije od 5 godina, ova oprema nije rentabilna za održavanje."}
+{"id": "ij_111", "prediction": "Rečenica: Donesena je presuda u predmetu protiv Marice Ćulum i drugih za krivična dela organizovanog kriminala i neovlaštenog prometa opoj"}
+{"id": "ij_112", "prediction": "Rečenica: Žalbeno vijeće potvrdilo preostali deo presude."}
+{"id": "ij_113", "prediction": "OKVIR ZA PRAĆENJE"}
+{"id": "ij_114", "prediction": "Rečenica: Pored toga što se uvođenjem ovih ad hoc mera nije mogla izbjeći određena nesigurnost i dodatno opterećenje ne"}
+{"id": "ij_115", "prediction": "Međutim, nijedna institucija ne smeje sebi dozvoliti luksus da postignute rezultate posmatra isključivo u odnosu na protekli period"}
+{"id": "ij_116", "prediction": "Primljena su sredstva od Norveške za finansiranje dve pozicije u PORZ-u."}
+{"id": "ij_117", "prediction": "Rečenica: Ako postoji rizik da je određeno vijeće “preopterećeno” suđenjima u određenom vremenskom periodu, dok ost"}
+{"id": "ij_118", "prediction": "Dvoje međunarodnih sudija još uvek su članovi prvostepenih vijeća, do okončanja predmeta."}
+{"id": "ij_119", "prediction": "Rečenica: Domaći tužioci koji će zameniti međunarodne tužioce kojima ističe mandat neće biti imenovani dok se ne obezbij"}
+{"id": "ij_120", "prediction": "Međutim, neophodna su trajnija rešenja koja zahtijevaju pomoć međunarodnih donatora i domaćih organa vlasti."}
+{"id": "ij_121", "prediction": "Rečenica: Neizvjesno je kada će domaći budžet biti usvojen i u kojem iznosu; no, budući da budžet nije usvojen za ve"}
+{"id": "ij_122", "prediction": "Rečenica: Prvi predmet odnosi se na bivšeg pomoćnika Ministra unutrašnjih poslova Srpske republike Bosne i Hercegovine, Momč"}
+{"id": "ij_123", "prediction": "Radni dani su svi dani u sedmici osim subote, nedelje i zvaničnih praznika."}
+{"id": "ij_124", "prediction": "Rečenica: Baza podataka i sistem koji je čini korisnom i upotrebljivom odraz su predanosti Tužilaštva u dokumentiranju sukoba i njegovih posled"}
+{"id": "ij_125", "prediction": "Njihov izveštaj je bio vrlo pozitivan i navodi da finansijski propisi i procedure 'općenito odražavaju čvrste okvire zasnovane na"}
+{"id": "ij_126", "prediction": "Rečenica: Od tog broja 4 mesta će biti popunjena integracijom koja će biti provedena 30."}
+{"id": "ij_127", "prediction": "Ured registrara i Sud aktivno rade na angažiranju dodatnog broja sudija kako bi se popunila upražnjena mesta i osiguralo da vijeća r"}
+{"id": "ij_128", "prediction": "Uprkos ovim izazovima, posebni odel za organizirani kriminal je uspješno završio godinu."}
+{"id": "ij_129", "prediction": "U okviru ove projektne aktivnosti čija je vrednost oko 2 miliona KM, UR će kupiti znatne količine opreme za IT, AV i uredske opreme ko"}
+{"id": "ij_130", "prediction": "Sud je dobio 34 kancelarije, od kojih će 18 biti iskorišteno za smeštaj sudija Apelacionog odjeljenja Suda BiH"}
+{"id": "ij_131", "prediction": "Rečenica: To je posledica neuravnoteženosti kapaciteta, a to opet znači da se resursi iz opšteg kriminala dijele da bi se"}
+{"id": "ij_132", "prediction": "Optužnica tereti navedenu grupu za smišljeno i zajedničko delovanje s ciljem sticanja protivpravne imovinske koristi veće vred"}
+{"id": "ij_133", "prediction": "Rečenica: U toku pete faze promijenio se sastav mješovitih međunarodnih i domaćih vijeća i tužilačkih timova"}
+{"id": "ij_134", "prediction": "U suštini, sistem fiksnih vijeća koji je uveden na savet Ureda registrara zadržan je u svim odjelima i odjeljenjima Suda"}
+{"id": "ij_135", "prediction": "Odel za sudsku upravu upravlja sistemom za dodjelu predmeta za cjelokupno AV soba u sudnici 4 Krivično odeljenje (vidi do"}
+{"id": "ij_136", "prediction": "Nakon usvajanja budžeta, Sud je organizirao konferenciju za štampu kako bi upozorio javnost na ovaj problem i pozvao sve nadležne domaće"}
+{"id": "ij_137", "prediction": "Na ovaj način ovaj odel daje značajan doprinos efikasnom radu suda."}
+{"id": "ij_138", "prediction": "Pogled u sudnicu 4 sa mesta za sudije nakon postavljanja nove opreme i proširenja galerije za javnost."}
+{"id": "ij_139", "prediction": "Rečenica: Od samog početka projekta njegov glavni cilj je bio da osigura da BiH uspostavi saomodrživi sistem pravosuđa na"}
+{"id": "ij_140", "prediction": "Ova radna grupa okupila je sudije Suda, uposlenike Suda i uposlenike Ureda registrara da zajedno dođu do rešenja koja bi omog"}
+{"id": "ij_141", "prediction": "Rečenica: Važno je naglasiti da je teško planirati rad pretresnih vijeća za organizirani kriminal, jer u zavisnosti od krivičnog dela i"}
+{"id": "ij_142", "prediction": "Sud BiH, Tužilaštvo BiH, Ministarstvo pravde i Služba za zajedničke poslove, još uvek nema naznaka o visini nj"}
+{"id": "ij_143", "prediction": "Cilj ovog projekta je izrada modernih i efikasnih sigurnosnih procedura i protokola, te podizanje nivoa sigurnosti kako u Sudu BiH tako i"}
+{"id": "ij_144", "prediction": "Rečenica: Za vreme posjete okružnim tužilaštima u Doboju i Bijeljini, projektni tim je pregledao i ažurirao određ"}
+{"id": "ij_145", "prediction": "Stvaranje ekonomske vrednosti kako za domaće i za međunarodne investitore."}
+{"id": "ij_146", "prediction": "Očekivano imenovanje dvoje domaćih sudija kao zamjene za odlazeće međunarodne sudije još uvek se nije desilo zbog privremenih od"}
+{"id": "ij_147", "prediction": "Ured registrara će nastaviti da radi s rukovodiocima domaćih institucija i donatorima u cilju iznalaženja rešenja za nedostatak budžetski"}
+{"id": "ij_148", "prediction": "Rečenica: Isplate se vrše na osnovu rešenja o naknadi troškova svjedoku, potpisanih od strane predsjednika Vijeća sudaca"}
+{"id": "ij_149", "prediction": "Međutim, prilikom čitanja ovog budžeta treba obratiti pažnju na dve stvari."}
+{"id": "ij_150", "prediction": "Sud i Ured registrara željeli bi ovom prilikom izraziti svoju zabrinutost zbog izmena i dopuna Zakona o krivičnom postupku koje je odob"}
+{"id": "ij_151", "prediction": "Rečenica: S obzirom na navedena pitanja, mišljenja smo da Upravni odbor može dobiti znatan stepen uvjerenja po pitanju"}
+{"id": "ij_152", "prediction": "Radna mesta domaćih zaposlenika su uključivala: troje (3) pravnih saradnika, jednog (1) analitičara za bazu podataka o rat"}
+{"id": "ij_153", "prediction": "Sekretari Sekretar Upravnog odjeljenja, sekretar Odela III Krivičnog i sekretar Odela III Apelacionog odjeljenja pružaju"}
+{"id": "ij_154", "prediction": "Međutim, ključna izmena u odnosu na ovu budžetsku prezentaciju jeste izvjesno udaljavanje od strukture koja se zasnivala"}
+{"id": "ij_155", "prediction": "Rečenicu: Nakon izlaganja izvjestioca, reč se daje sudijama prema redu kojim su tražili reč, s tim da učesnik u raspravi"}
+{"id": "ij_156", "prediction": "Rečenica: Imajući u vidu razmere povećanja obima posla, planirano je i povećanje kapaciteta sudnica, arhiva i KDP-a u Sud"}
+{"id": "ij_157", "prediction": "U toku izvještajnog perioda analitičari su unijeli podatke o predmetima ratnih zločina prikupljene za vreme posjeta entitetskim tu"}
+{"id": "ij_158", "prediction": "Rečenica: Svrha ovih izmena jeste da se obezbijedi da ovaj projekat bude vođen na način koji je u skladu sa generalnom izjavom o"}
+{"id": "ij_159", "prediction": "Kako je to obrazloženo u \"Financijskom izvješaju\" deo 2, financijsko poslovanje do sada je bilo čvrsto sa stabilnim iz"}
+{"id": "ij_160", "prediction": "Vreme procesuiranja ovih predmeta pred Sudom BiH uveliko zavisi od vremena kada ih ustupi MKSJ."}
+{"id": "ij_161", "prediction": "Rečenica: Razumno uverenje je visoka razina uvjerenja, ali nije garancija da će revizija obavljena sukladno Međunarodnim standardima vrh"}
+{"id": "ij_162", "prediction": "Rečenica: Na primer, vijeće 1 postupa u preliminarnoj fazi u predmetu A, rješava žalbe protiv određivanja pritvora u pred"}
+{"id": "ij_163", "prediction": "Najvažniji ostvareni ciljevi: Nakon što je Parlament usvojio Zakon o izvršenju krivičnih sankcija, pritvora i drugih m"}
+{"id": "ij_164", "prediction": "Prenos ovlasti izvršnih službenika Ureda registrara odvijaće se u skladu sa ovim prijedlogom i to na sledeći način: a."}
+{"id": "ij_165", "prediction": "Rečenica: Suda na zahtjev VSTV je izdalo rešenje 25."}
+{"id": "ij_166", "prediction": "Sudsko vijeće izreklo oslobađajuće presude za optuženog Neđu Ikonića i Gorana Markovića od optužbe da su počin"}
+{"id": "ij_167", "prediction": "Rečenica: Sa svim informacijama koje saopćava svedok i koje primi Ured za podršku svjedocima postupa se na profesionalan način i se dostav"}
+{"id": "ij_168", "prediction": "Odel za sudsku upravu i Pravni odel su učestvovali na trodnevnom seminaru na temu “Pouzdanost svjedočenja i kredibilit"}
+{"id": "ij_169", "prediction": "Rečenica: Kod ostalih sredstava, gubitak smanjio se u prethodnim periodima procjenjuju se kod svakog izvještavanja, tražeći"}
+{"id": "ij_170", "prediction": "Uspostavljanje centralizovane i ažurirane baze podataka ratnih zločina prilično dugo traje, i evidencija je još uvek nepotpuna"}
+{"id": "ij_171", "prediction": "Sud i Tužilaštvo BiH moraju efikasno konsolidovati i ažurirati evidenciju predmeta ranih zločina."}
+{"id": "ij_172", "prediction": "Sve zamolnice za međunarodnu pravnu pomoć koje je Posebni odel za ratne zločine u drugom tromjesečju uputio Uredu tužila"}
+{"id": "ij_173", "prediction": "Rečenica: Posebni odel za ratne zločine je završio aktivnosti na upošljavanju osoblja za rad na ovom projektu koji su učestvoval"}
+{"id": "ij_174", "prediction": "Apelaciono odeljenje Suda izreklo je 5 drugostepenih presuda u odnosu na 6 optuženih."}
+{"id": "ij_175", "prediction": "Rečenica: Uz to su se istovremeno odvijale aktivnosti na nesmetanom prenosu znanja i veština na domaće osoblje i jačanju"}
+{"id": "ij_176", "prediction": "U tu svrhu, nastavit će se poduzimati mere za efikasnije rešavanje predmeta kroz racionalnije korištenje sudnica, revidiranje broja sv"}
+{"id": "ij_177", "prediction": "Zbog načina na koji je ovo krivično delo počinjeno Sudsko vijeće je Ivanovića osudilo na zatvorsku kaznu u trajanju"}
+{"id": "ij_178", "prediction": "Rečenica: Zbog toga se proces angažiranja domaćih sudija odvija dosta sporo, tako da neka mesta ostaju upražnjena mjesecima up"}
+{"id": "ij_179", "prediction": "Rečenica: Nastavljen je i proces automatizacije biblioteke u skladu sa međunarodnim standardom bibliografskog opisa (ISBD), tako da je obrađeno"}
+{"id": "ij_180", "prediction": "Rečenica: Uporedo sa ovim procesom, ne mesta međunarodnih sudija su postepeno imenovane njihove domaće kolege."}
+{"id": "ij_181", "prediction": "Sud i Ured registrara ističu da će biti neophodno naći dodatne kandidate za popunu novih radnih mesta, kako bi se u ravnotežu doveli sudi"}
+{"id": "ij_182", "prediction": "U tijesnoj saradnji sa MKSJ i domaćim organima gonjenja, posebni odel aktivno učestva u provođenju istraga i krivičn"}
+{"id": "ij_183", "prediction": "Znanje međunarodnih tužilaca i osoblja, njihovo iskustvo i vještine koje posjeduju, a koje su svojstvene praksi u njih"}
+{"id": "ij_184", "prediction": "Rečenica: Sve u sudnici i u sudnici."}
+{"id": "ij_185", "prediction": "Tim za Srebrenicu (Tim VI) je analizirao prvostepenu presudu u predmetu Franc Kos i ostali, kojom su Franc Kos, Stanko Kojić, Vlastimir Gol"}
+{"id": "ij_186", "prediction": "Ured registrara Napomene (nastavak) Bitne računovodstvene politike (nastavak) (j) Obaveze prema dobavljačima i druge ob"}
+{"id": "ij_187", "prediction": "Ova izmena bi se mogla pozitivno odraziti i na izvještaje Ureda registrara."}
+{"id": "ij_188", "prediction": "Na primer, broj predmeta u radu koji ispunjavanju POOK-ove Kriterije za odabir predmeta, broj predmeta korupcije, zatvorske kazne izre"}
+{"id": "ij_189", "prediction": "Aktivnosti odela i način na koji su vezani za rad Suda i Ureda opisani su u daljem tekstu."}
+{"id": "ij_190", "prediction": "Rečenica: Od samog početka primjene ovog projekta odvijaju se programi za edukaciju i savjetovanja između međunarodnog i"}
+{"id": "ij_191", "prediction": "Privremeno finansiranje, smanjenje troškova i mere štednje odrazile su se na rad POOK-a."}
+{"id": "ij_192", "prediction": "Ova služba je glavno mesto kontakta Suda sa vanjskim svijetom, te pruža odgovore na pitanja o postupcima, strukturi i rad"}
+{"id": "ij_193", "prediction": "Rečenica: To se odnosi na sva rešenja o preuzimanju ili ustupanju predmeta na prijedlog stranaka."}
+{"id": "ij_194", "prediction": "Rečenica: Osnovna misija Posebnog odela za ratne zločine je da obezbijedi pravedno rešavanje kršenja, onih za koje se sumn"}
+{"id": "ij_195", "prediction": "Rečenica: Detaljnije informacije se mogu dati na raspolaganje pojedinačnim vanjskim agencijama, uključujući i vanjske revizore;"}
+{"id": "ij_196", "prediction": "Rečenica: Neispunjavanje punog obima zadataka ili nedjelotvorno korištenje sredstava u bilo kojem elementu organizacije će uticati na"}
+{"id": "ij_197", "prediction": "Rečenica: Ovaj trend će se nastaviti i u narednom periodu, s obzirom da je lista ovlaštenih advokata uglavnom formirana i ne oček"}
+{"id": "ij_198", "prediction": "Rečenica: Gubitak uslijed pada vrednosti priznaje se kada knjigovodstveni iznos nekog sredstva ili jedinice koja generira nov"}
+{"id": "ij_199", "prediction": "Nadalje, Ured registrara primjenjuje mere štednje gdje god to ne utiče na normalan rad i ne ugrožava podršku domaćim institucijama."}
+{"id": "ij_200", "prediction": "Rečenica: Ovaj finansijski uticaj na domaći budžet je direktna posledica prebacivanja osoblja Ureda Registrara na institucije."}
+{"id": "ij_201", "prediction": "Ured registrara je osigurao sredstva preko Side za dogradnju IT mreže, međutim ostaje još mnogo pitanja koja treba rešiti."}
+{"id": "ij_202", "prediction": "U okviru Plana borbe protiv korupcije, redovno će se ažurirati uspostavljene evidencije koje omogućavaju praćenje kaznene polit"}
+{"id": "ij_203", "prediction": "Rečenica: Trenutnim pravnim, proceduralnim i administrativnim preprekama za obezbjeđenje međunarodne pravne pomoći treba pristupiti na"}
+{"id": "ij_204", "prediction": "Radno vreme Suda je od 08.00 do 16.00 sati svakim radnim danom."}
+{"id": "ij_205", "prediction": "Rečenica: Gubitak uslijed pada vrednosti se stornira ako postoji neka naznaka da se gubitak uslijed pada vrednosti smanjio i da je doS"}
+{"id": "ij_206", "prediction": "Rečenica: Posebni odel za ratne zločine je takođe podnio dvadeset jedan (21) zahtjev za provjeru predmeta pohranjenih u"}
+{"id": "ij_207", "prediction": "Rečenica: **Prosječan broj optuženih uzimajući u obzir sve potvrđene optužnice je sledeći: • Ratni zločini:"}
+{"id": "ij_208", "prediction": "U izvještajnom periodu analitičari su unijeli 36 KT –RZ predmeta, 61 KTA-RZ predmeta i 10 KTN-RZ predmeta u ko"}
+{"id": "ij_209", "prediction": "Rečenica: Saradnja je od suštinske važnosti u postizanju ciljeva i svrha koji se nalaze pred obe institucije, te domaćom i međunar"}
+{"id": "ij_210", "prediction": "Ovo je uglavnom zbog trajnih ušteda jer je uposlen jedan posebni savetnik koji je već radio u Posebnom odjelu za ratne zločine pa nije"}
+{"id": "ij_211", "prediction": "Rečenica: Predmeti u kojima su podignute optužnice tiču se optužbi za krivična dela organizovani kriminal/udruživanje radi izvr"}
+{"id": "ij_212", "prediction": "Rečenica: Prvostepena presuda je donesena u predmetu Momir Pelemiš i Slavko Perić i dvojica optuženih su osuđena na"}
+{"id": "ij_213", "prediction": "Rečenica: Cilj sastanka bio je da se utvrde potrebe svjedoka i razrade mere podrške, uključujući i angažovanje vladin"}
+{"id": "ij_214", "prediction": "Ured registrara je spreman i dalje pružiti profesionalnu podršku Tužilaštvu u sprovodjenju svih pravnih, administrativnih, tehničkih i"}
+{"id": "ij_215", "prediction": "Sudovi i tužilaštva obavezni su dostaviti svoje predloge VSTV-u u vezi sa uspostavljanjem odjeljenja za ratne zločine i sist"}
+{"id": "ij_216", "prediction": "Rečenica: Osuđen je na zatvorsku kaznu od dve godine i šest mjeseci."}
+{"id": "ij_217", "prediction": "Regionalna saradnja Tužioci Posebnog odela za ratne zločine su u prošloj godini uputili pravosudnim organima Republike Hrvatske ne"}
+{"id": "ij_218", "prediction": "Sud neko vreme ukazuje na potrebu izmjene i dopune Zakona o Sudu BiH kako bi se uspostavila jednostavnija i finkcionalnija sudska up"}
+{"id": "ij_219", "prediction": "Rečenica: Suda će u svom dugoročnom uspjehu obažiti iskustvo i modele za dalje zajedničko rešavanje problema."}
+{"id": "ij_220", "prediction": "Rečenica: Poslovi iz mjerodavnosti Suda obavljaju se u okviru organizacijskih jedinica: Kaznenog odela, Upravnog odela, Ap"}
+{"id": "ij_221", "prediction": "Rad sudskih vijeća u predmetima organizovanog kriminala je zavisi od krivičnog dela i propisane krivične sankcije, moguće je da u pred"}
+{"id": "ij_222", "prediction": "Grafikon koji predstavlja pregled prosječnog troška prvostepene presude za Sud BiH i Tužilaštvo BiH."}
+{"id": "ij_223", "prediction": "Rečenica: Ti planovi će sadržavati podatke o mestima ekshumacija, kao i informacije o angažovanju dodatnih istražitelja, pravnih"}
+{"id": "ij_224", "prediction": "Rečenica: Nisu uključeni u ove vrednosti jer nisu bili u fazi glavnog pretresa na kraju svakog mjeseca."}
+{"id": "ij_225", "prediction": "Rečenica: Ovaj model za koordinaciju predmeta obuhvaća, pored drugih mera, i planove za šire i produktivnije statusne konferencije prije"}
+{"id": "ij_226", "prediction": "Rečenica: Doći će do smanjenja budžeta za Sud BiH i Tužilaštvo BiH na stavkama kao što su kapitalni izdaci, troškovi svj"}
+{"id": "ij_227", "prediction": "Rečenica: Predmeti su preraspodijeljeni kako bi se obima posla unutar Odela ravnomjerna podelila."}
+{"id": "ij_228", "prediction": "Rečenica: Apelaciono A odeljenje Suda izrekllo je 7 drugoostepenih presuda u od dnosu na 18 optuženih i donnes"}
+{"id": "ij_229", "prediction": "Rečenica: Predmet Kravica (Miloš Stupar, i dr.) prvi je predmet u Bosni i Hercegovini u kojem je izrečena osuđujuća"}
+{"id": "ij_230", "prediction": "Rečenica: Nakon završenog procesa glasanja, odgovorna osoba sačinjava izveštaj o rezultatima glasanja i podnosi ga predsjednik"}
+{"id": "ij_231", "prediction": "Na osnovu ovog uputstva obaveza je analitičara i Pisarne Tužilaštva BiH da dostavljaju sedmični izveštaj o otvorenim KT"}
+{"id": "ij_232", "prediction": "Seminare je organizovao međunarodni specijalni savetnik u POOK-u, uz podršku Ureda registrara."}
+{"id": "ij_233", "prediction": "Rečenica: Izuzetak od ovog principa rotiranja jeste onda kada vijeće postupa kao celina (odnosno na glavnom pretresu) kada uvek predsj"}
+{"id": "ij_234", "prediction": "Rečenica: Do kraja godine je odel riješio 3 takvi premeta, dok je 13 predmeta još u toku."}
+{"id": "ij_235", "prediction": "Sud je izrekao jedinstvenu kaznu u trajanju od četiri godine i šest mejseca protiv optuženog Beganovića i dve pojedinačne"}
+{"id": "ij_236", "prediction": "Ova valuta razlikuje se od valute zemlje u kojojoj je Ured registrara smešten."}
+{"id": "ij_237", "prediction": "Rečenica: Očigledna nezainteresiranost sudija koji rade na višim sudovima u celom državi između ostalih i onih sa vrhov"}
+{"id": "ij_238", "prediction": "Rečenica: Ta rešenja moguće je pretraživati uz mnoge kriterije kao što je pretraživanje čitavog teksta, a opcije pretraživanja"}
+{"id": "ij_239", "prediction": "Rečenica: Iako su data obećanja u pogledu sredstava za ovaj period, još uvek ostaje bojazan da iznos od 2 miliona još nije up"}
+{"id": "ij_240", "prediction": "Službe za pružanje podrške Odel za sudsku upravu i Pravni odel Upravljanje radom službi za pružanje podrške Suda Bi"}
+{"id": "ij_241", "prediction": "GODINE Uvod Finansijski plan za međunarodnu podršku pravosudnim institucijama Bosne i Hercegovine podijeljen je na četiri dela."}
+{"id": "ij_242", "prediction": "Rečenica: Očigledna nezainteresovanost sudija koji rade na višim sudovima u celom državi, između ostalih i onih sa vrh"}
+{"id": "ij_243", "prediction": "Ured registrara i dalje sarađuje sa rukovodiocima domaćih institucija i donatorima, nastojeći naći rešenja za zadovoljavanje manj"}
+{"id": "ij_244", "prediction": "Rečenica: **Posebni odel za ratne zločine i Odel suda za ratne zločine** jedinstveni su primeri moderne primjene međunarodnog"}
+{"id": "ij_245", "prediction": "Rečenica: POOK je u tijesnoj saradnji sa organima reda uspio brzo uhapsiti sve koji su bili umiješani u ovo teško krivič"}
+{"id": "ij_246", "prediction": "Ako se u budućnosti ne obezbijede sredstva za tranziciju ovih radnih mesta u Sud, sudije Suda neće imati adekvatnu podršku u vo"}
+{"id": "ij_247", "prediction": "Svjesni smo i da ništa od ovoga ne bi bilo moguće bez podrške predsjednice suda i glavnog tužioca, kao i saradnika iz obe ove"}
+{"id": "ij_248", "prediction": "Sudije takođe imaju razne obaveze koje se odnose na predmete u različitim fazama postupka, kao što su: prethodni postupak (izdavan"}
+{"id": "ij_249", "prediction": "Usvajanje i primena ovog dokumenta predstavlja poslednji korak ka potpuno integrisanoj strukturi i radnim mestima prenesenim iz Ureda registrara."}
+{"id": "ij_250", "prediction": "Rečenica: Predlažemo da se uspostavi proces odobravanja u slučajevima kada se izveštaj menja."}
+{"id": "ij_251", "prediction": "Sudsko i vijek Bosne i Hercegovine je zahtjev Visokom sudskom i tužilačkom vijeću za imenovanje jedanaest (11)"}
+{"id": "ij_252", "prediction": "Kao posledica toga, rukovodioci su u partnerstvu sa izvršiocima projekta razvili ovu najnoviju procjenu budžeta."}
+{"id": "ij_253", "prediction": "Rečenica: Osim što su imali priliku da se upoznaju sa radom ovog odela MKSJ-a, članovi tima također su potakli pitanje formaliz"}
+{"id": "ij_254", "prediction": "Sud može razrešiti dodatnog branitelja ukoliko ocijeni da priroda i intenzitet postupka ne opravdavaju njegovu dalju angažovanost"}
+{"id": "ij_255", "prediction": "Tužilaštva KT BIHAĆ KT ORAŠJE KT TUZLA KT ZENICA KT GORAŽDE KT TRAVNIK KT MOSTAR KT SARAJEVO KT LIVNO OT BANJA"}
+{"id": "ij_256", "prediction": "U tom smislu, namera OKO-a je da ubuduće napore usmjeri na usavršavanje advokata koji su ovlašteni za zastupanje i njihovu"}
+{"id": "ij_257", "prediction": "Nekretnine i oprema, postrojenja i oprema, iskazuju se po istorijskom troSku ili nadoknadivom iznosu, zavisi i t a je"}
+{"id": "ij_258", "prediction": "Rečenica: Optuženi se, između ostalog, terete za krivična dela organizovanog kriminala, ubistva, trgovine narkoticima."}
+{"id": "ij_259", "prediction": "Rečenica: Teme ovogodišnjeg savjetovanja su bile: zakonitost dokaza u predmetima organizovanog kriminala, praktična primena predmeta Evropskog"}
+{"id": "ij_260", "prediction": "Rečenica: Presude u kojima su izrečene uslovne mere donesene su u deset (10) predmeta protiv dvadeset šest (26) lica."}
+{"id": "ij_261", "prediction": "Svrha izmena je bila da se interni akti Suda usaglase sa izmjenama Zakona o slobodi pristupa informacijama u BiH i preporukama Ag"}
+{"id": "ij_262", "prediction": "Rečenica: Takođe je bitno napomenuti da MKSJ može uvek odlučiti da ukine svoju odluku o ustupanju predmeta, ukoliko se"}
+{"id": "ij_263", "prediction": "Ured registrara je odlučio da provede tendersku proceduru za sve potrebne kapitalne investicije, jer vreme stvarnih nabavki zavisi od priliva novca"}
+{"id": "ij_264", "prediction": "Gubitak uslijed pada vrednosti priznaje se u bilansu uspjeha."}
+{"id": "ij_265", "prediction": "Rečenica: Kako je i očekivano, tokom ove godine nije bilo značajnih promena u ukupnom broju ovlaštenih advokata."}
+{"id": "ij_266", "prediction": "Kod procjene upotrebne vrednosti, procijenjeni budući novčani tokovi se diskontiraju na sadašnju vrednost, koristeći diskontnu stop"}
+{"id": "ij_267", "prediction": "Rečenica: Za vreme trećeg kvartala, POOK je ostvario uspješne rezultate u važnim predmetima koji između ostalog uključuju"}
+{"id": "ij_268", "prediction": "Rečenica: Trenutno se, također, poduzimaju brojne aktivnosti u području rada, posebnog odela za organizovani kriminal, privredni kriminal"}
+{"id": "ij_269", "prediction": "Mreža podrške Sudu („Mreža“) uspostavila je služba za odnose sa javnošću, srađujući sa nevladinim organiz"}
+{"id": "ij_270", "prediction": "Rečenica: Izrađen je nacrt SRPI-ja i sada ga razmatra Tranzicijsko vijeće, kao telo koje zvanično usvaja Plan."}
+{"id": "ij_271", "prediction": "Rečenica: Posebno treba pomenuti veliku donaciju periodičnih publikacija od strane biblioteke u MKSJ, koja je u biblioteci značajno obog"}
+{"id": "ij_272", "prediction": "Dvojni procesi tranzicije i integracije stoje iz tih promena."}
+{"id": "ij_273", "prediction": "Rečenica: Organizacija i budžet za prve dve od pet godina trajanja projekta."}
+{"id": "ij_274", "prediction": "Rečenica: Druga strukturalna izmena posledica je potrebe da se pruži podrška vijeću za organizovani kriminal."}
+{"id": "ij_275", "prediction": "Kada je reč predmetima terorizma, u januaru ove godine došlo je do nekoliko hapšenja osoba koje se povezuju sa navodnim teroristi"}
+{"id": "ij_276", "prediction": "Rečenica: Tokom ovog perioda su podignute dve optužnice zbog korupcije, uključujući zloupotrebu položaja i primanje dara i drug"}
+{"id": "ij_277", "prediction": "Rečenica: Sedam preporuka nisu više primjenjljive, četiri preporuke su objedinjene a dve preporuke su prevaziđene, što dovodi do bro"}
+{"id": "ij_278", "prediction": "Rečenica: Nakon toga, komisija će proslediti spisak prijedloga opštoj sjednici Suda na dalje razmatranje i usvajanje."}
+{"id": "ij_279", "prediction": "Rečenica: Stoga je naročito važno da se ovo telo formira u roku koji je predviđen strategijom."}
+{"id": "ij_280", "prediction": "Optužnice su se odnosile na krivična dela krijumčarenja ljudima, krivotvorenje novca, neovlašteni promet opojnim drogama, ut"}
+{"id": "ij_281", "prediction": "Naš rad ne pruža apsolutno uverenje da ne postoje materijalne greške, gubici ili prevara."}
+{"id": "ij_282", "prediction": "Rečenica: Predmet prevare Apelaciono vijeće Suda BiH, u predmetu Zahid Popaja, proglasilo je optuženog krivim za krivično del"}
+{"id": "ij_283", "prediction": "Važno je napomenuti da u vezi sa psihičkim osobenostima svjedoka koji svjedoče u predmetima ratnih zločina, takvi svjedoci imaju"}
+{"id": "ij_284", "prediction": "Rečenica: Tokom ove godine odel je pružio podršku za ukupno 5 svjedoka Tužilaštva."}
+{"id": "ij_285", "prediction": "Bile su dve svijetle tačke vrijedne pomena u ovoj kategoriji."}
+{"id": "ij_286", "prediction": "Sarajevo optuženi za krivično delo pranja novca, a optuženi Can se tereti i za krivično delo ilegalnog posjedovanja oru"}
+{"id": "ij_287", "prediction": "Rečenica: Pored toga, tokom izvještajnog perioda Krivično odeljenje je nakon okončanja glavnog pretresa donijelo 6 presuda"}
+{"id": "ij_288", "prediction": "Rečenica: Izmjene računovodstvenih procjena priznaju se u periodu u kojoj je procjena revidirana ako se izmena odnosi"}
+{"id": "ij_289", "prediction": "Svjedoka Sigurne kuće Sluzbenik u pratnji Hotelski smeštaj Dodataka za hranu Medicinski Nadoknada izgubljene dnevnice Transportat Relok"}
+{"id": "ij_290", "prediction": "Na primer, u ovaj projekat se sada uračunavaju i troškovi podrške odsjeku za organizovani kriminal u vidu tri tužilačka tima"}
+{"id": "ij_291", "prediction": "Rečenica: Treba naglasiti da je prije stupanja na snagu izmena i dopuna Pravilnika o postupku i dokazima MKSJ, Tužilaštvo BiH pod"}
+{"id": "ij_292", "prediction": "S tim u vezi, Bentley Jennison trenutno radi na projektu podrške domaćem kadru na racionalizaciji ključnih procesa i razvijanju radnih sistema i standarda"}
+{"id": "ij_293", "prediction": "Rečenica: Prema očekivanjima, ove godine nije došlo do značajne promene u ukupnom broju ovlaštenih advokata."}
+{"id": "ij_294", "prediction": "Rečenica: **\"Damir Kos, sudija Vrhovnog suda Republike Hrvatske i gđa Azra Miletić, sudija Apelacionog odjeljenja"}
+{"id": "ij_295", "prediction": "Ured registrara za Posebni odel za ratne zločine i Posebni odel za organizirani kriminal, privredni kriminal i korupciju Tužilaštva BiH Primarn"}
+{"id": "ij_296", "prediction": "Rečenica: Osoblje odela vrši procjenu svjedoka koji svjedoče pred Sudom BiH uzimajući u obzir prvenstveno njihovo psih"}
+{"id": "ij_297", "prediction": "Sud BiH je potvrdio tri optužnice protiv trojice."}
+{"id": "ij_298", "prediction": "Rečenica: Ovi predmeti vođeni su protiv policijskih službenika za lakša krivična dela koja su se uglavnom odnosila na primanje ili"}
+{"id": "ij_299", "prediction": "U vreme obavljanja završne revizije bile su u tijeku aktivnosti unošenja u bazu aktivnih sudskih predmeta."}
+{"id": "ij_300", "prediction": "Rečenica: Izazovi s kojima se suočava posebni odel za ratne zločine. Jedan od ključnih izazova s kojim se posebni o"}
+{"id": "ij_301", "prediction": "Rečenica: **Napravljena je dodatna provera troškova osoblja i povrata PDV-a u cilju dodatne kontrole tačnosti financijske"}
+{"id": "ij_302", "prediction": "Ukupan broj predmeta u radu u toku godine"}
+{"id": "ij_303", "prediction": "U slučajevima kada je Tužilaštvo već informisalo Sud da se istraga u nekim predmetima još uvek provodi, Tužilaštvo je obavije"}
+{"id": "ij_304", "prediction": "Rečenica: Obezbijen su i sredstva za dvoje domaćih sudija koji će zameniti međunarodne sudije."}
+{"id": "ij_305", "prediction": "Sudije imaju različite obaveze vezane za različite faze postupka, kao što je prethodni postupak (donošenje raznih naredbi i re"}
+{"id": "ij_306", "prediction": "Ista stvar se može desiti i sa optuženima koji su još uvek na slobodi do momenta kada njihove predmete ustupi MKSJ."}
+{"id": "ij_307", "prediction": "Rečenica: Tužilaštvo BiH vrši detaljan pregled predmeta kako bi ustanovilo u kojim su predmetima ratnih zločina ti izvještaji prim"}
+{"id": "ij_308", "prediction": "Sud je nastavio ulagati napore na provođenju mera iz domaće Strategije za rešavanje predmeta ratnih zločina (u daljem tekstu: Strategija),"}
+{"id": "ij_309", "prediction": "Rečenica: Svi zahtjevi za pomoć koji se odnose na pretraživanje istražnih materijala, ovjeravanje materijalnih dokaza i izmjene"}
+{"id": "ij_310", "prediction": "Rečenica: U cilju poboljšanja pravne analize i istraživačkih metoda, Pravni odel je uspostavio internu bazu podataka pod naziv"}
+{"id": "ij_311", "prediction": "Tužilaštvo BiH je pripremilo i treći izveštaj koji je obuhvatio 69 (šezdeset devet) predmeta, i dostavilo ga Sudu BiH"}
+{"id": "ij_312", "prediction": "U izvještajnom periodu, Tužilaštvo BiH još uvek traži načine kako bi u potpunosti realizovalo zaključak br."}
+{"id": "ij_313", "prediction": "Rečenica: Izgleda da najveći broj kandidata koji se prijavljuju za radna mesta na Sudu dolaze iz opštinskih sudova i uglavnom žive"}
+{"id": "ij_314", "prediction": "Rečenica: Pošto je Planom tranzicije predviđeno imenovanje dodatnih novih domaćih sudija koji bi u narednoj godini i narednim mjes"}
+{"id": "ij_315", "prediction": "Na primer, jedna od mera koju je potrebna što prije poduzeti jeste usvajanje izmena i dopuna Zakona o krivičnoj postupku i Zakona o Sudu"}
+{"id": "ij_316", "prediction": "Projekt VSTV-a kojeg financira Norveška vlada omogućava dalje financiranje dve pozicije u okviru projekta baze podataka ratnih zloč"}
+{"id": "ij_317", "prediction": "Rečenica: Cilj ovog priručnika je standardizacija najbolje prakse u pogledu forme i sadržaja optužnica i dokaznih materijala,"}
+{"id": "ij_318", "prediction": "U skladu sa rezultatima i preporukama iz analize, te institucije će preduzeti sve neophodne mere i aktivnosti, uključujući i pokretanje od"}
+{"id": "ij_319", "prediction": "Ured registrara će nastaviti da radi sa rukovodiocima državnih institucija i donatorima u cilju iznalaženja odgovarajućih rešenja za"}
+{"id": "ij_320", "prediction": "Rečenica: Kao razloge angažiranja na određeno vreme, sud navodi: porodiljsko odsustvo (osam osoba), sporazumni prekidi"}
+{"id": "ij_321", "prediction": "Sud i VSTV će u naredne dve godine zajednički razraditi i implementirati sistem \"Softver za koordinaciju predmeta\", koji uvažava posebne pot"}
+{"id": "ij_322", "prediction": "Tužioci posebnog odela za ratne zločine su dužni novo-imenovanom tužiocu prebaciti sve svoje aktivne predmete ekshumacija (u koj"}
+{"id": "ij_323", "prediction": "Ovaj izveštaj bi takođe trebao sadržavati dovoljno informacija na osnovu kojih bi se odlučivalo da li pojedini predmet treba"}
+{"id": "ij_324", "prediction": "Rečenica: Navedena promena, uz manje korekcije u preporuci danoj vezano za upošljavanje su i jedine promene u odnosu na Nacrt"}
+{"id": "ij_325", "prediction": "Ured registrara je u stalnom kontaktu sa donatorima kako bi osigurao da se sredstva prime na vreme."}
+{"id": "ij_326", "prediction": "Uvedena je nova baza podataka sudskih rešenja i presuda, kao i sistem elektronske distribucije sudskih rešenja."}
+{"id": "ij_327", "prediction": "Rečenica: Uravnotežen pristup nalaže da strukturni razvoj bude takav da vredi za sve institucije."}
+{"id": "ij_328", "prediction": "Rečenica: Za objavu sudskih oglasa i saopćenja koja se obavljaju u skladu sa zakonom i drugim propisima, služi oglasna p"}
+{"id": "ij_329", "prediction": "Ovaj tim će ubuduće intervenisati i rješavati predmete iz raznih delova zemlje koje nadležni regionalni tužilački timovi ne budu mogli"}
+{"id": "ij_330", "prediction": "Rečenica: Kriteriji POOK-a imali su za cilj i da prošire nadležnost ovog odela u krivičnim djelima terorizma; ovo je bio vr"}
+{"id": "ij_331", "prediction": "Rečenica: Predmet koji se tiče krivičnog dela korupcije U predmetu protiv Gorana Bilića i dr."}
+{"id": "ij_332", "prediction": "Rečenica: Tim za Srebrenicu U izvještajnom periodu Tim šest je uspješno okončao sudske postupke u tri (3) predmeta,"}
+{"id": "ij_333", "prediction": "Rečenica: Tužilaštvo KT BIHAĆ KT ORAŠJE KT TUZLA KT ZENICA KT GORAŽDE KT TRAVNIK KT MOSTAR KT SARAJEVO 12"}
+{"id": "ij_334", "prediction": "Realizacija Državne strategije za rad na predmetima ratnih zločina Tužilaštvo BiH je poduzelo radnje za realizaciju sljedećih strateški"}
+{"id": "ij_335", "prediction": "Rečenica: Treba konstatovati i to da je moguće u toku postupka zameniti tužioca bez negativnih posledica, dok se to ne može uraditi"}
+{"id": "ij_336", "prediction": "Rečenica: To će uključivati odgovornost za nadgledanje koordinacije i podržavanje saradnje između odela po pitanjima koji su"}
+{"id": "ij_337", "prediction": "Rečenica: Jedan od primera predloženih rešenja je prijedlog radne grupe da se zakazuju pretresi sa po dve sesije dnevno po sudnici"}
+{"id": "ij_338", "prediction": "Rečenica: Tužioci koji rade na predmetima ratnih zločina su jednoglasno zaključili da izveštaj treba predati Sudu radi strateš"}
+{"id": "ij_339", "prediction": "Rečenica: Takođe će pomoći ljudima koji nisu naučeni ili prirodno skloni da koriste ranije odluke kao neku vrstu smjernica, da"}
+{"id": "ij_340", "prediction": "OSCE je objavio izveštaj o usklađivanju zakona koji se primjenjuje u predmetima ratnih zočina."}
+{"id": "ij_341", "prediction": "Rečenica: Optužnica podignuta protiv glavnih počinilaca i pomagača za krivično delo terorizma i druga dela povezana sa"}
+{"id": "ij_342", "prediction": "Rečenica: Stojeći žalbeni postupci i pravni lijekovi više su nego dovoljni da zaštite prava optuženih, tako da bi ovakve"}
+{"id": "ij_343", "prediction": "U ovom planu se nalazi do bitnog pomaka u resursima, gdje se odgovornost za finansiranje izgradnje kapaciteta ustupa mesto domaćoj finansi"}
+{"id": "ij_344", "prediction": "Rečenica: Nakon što je opšta sjednica Suda u principu usvojila izveštaj, osnovana je komisija koja bi razmotrila prijedlo"}
+{"id": "ij_345", "prediction": "Rečenica: Prve dve odluke po žalbama potvrdile su prvostepene presude i u pogledu presude i u pogledu visine kazne."}
+{"id": "ij_346", "prediction": "Rečenica: Do danas je posebno značajna primena znanja i iskustava koja je POOK prikupio iz predmeta koji se odnose na teroriz"}
+{"id": "ij_347", "prediction": "Rečenica: Pored zatvorske kazne, u odnosu na optužene Muniba Ušanovića i Miodraga Kureša izrečena je mera"}
+{"id": "ij_348", "prediction": "Rečenica: Prvostepena presuda je izrečena nepromijenjena u dijelu koji se odnosi na razrešenje dužnosti da bi se pokrili tro"}
+{"id": "ij_349", "prediction": "Tužilaštvo MKSJ blagovremeno odgovaralo na zahtjeve i obično davalo pozitivna mišljenja o prijedlozima Posebnog odela"}
+{"id": "ij_350", "prediction": "Pored toga, je donijelo 12 presuda u odnosu na 16 optuženih i 25 presuda u odnosu na 34 optužena na osnov"}
+{"id": "ij_351", "prediction": "Ovaj predmet, izuzetno osjetljiv prirode, ima prirodu krivičnog dela i potencijalnu metu. Predsjednicu Suda BiH je nakon"}
+{"id": "ij_352", "prediction": "Rečenica: Stoga je i cilj ove nove organizacione strukture da se pažnja usmjeri na ove ključne ciljeve, odnosno da se z"}
+{"id": "ij_353", "prediction": "Rečenica: Pregled je organiziran prema odredbama iz Zakona o krivičnom postupku Bosne i Hercegovine, Krivičnog zakona Bosne i Herce"}
+{"id": "ij_354", "prediction": "Rečenica: Priručnik je jednostavan i praktičan vodič za situacije sa kojima će se sudije."}
+{"id": "ij_355", "prediction": "Međutim, VSTV još uvek nije dovršilo ovu proceduru zbog neusvajanja budžeta."}
+{"id": "ij_356", "prediction": "Rečenica: Pošto državna Pritvorska jedinica (PJ) radi punim kapacitetom sa 21 zatvorenikom, veliki broj zatvoren"}
+{"id": "ij_357", "prediction": "Rečenica: Analizirajući broj i prirodu predmeta u fazi glavnog pretresa, zaključeno je da maksimalan broj predmeta u fazi glavnog pretresa"}
+{"id": "ij_358", "prediction": "Rečenica: Prijem predmeta Mejakić i drugi, Ljubičić, Rašević i Todović. Kako je navedeno na drugim mestima u ovom izv"}
+{"id": "ij_359", "prediction": "Opća sjednica može punovažno odlučivati, ako je prisutno najmanje dve trećine sudija."}
+{"id": "ij_360", "prediction": "Učesnici su obaviješteni o radnim rezultatima odela OKO i imali su priliku razmijeniti iskustva kao i obogatiti svoje z"}
+{"id": "ij_361", "prediction": "Stoga je potrebno da se razumiti, kako bi se u potpunosti izračunao."}
+{"id": "ij_362", "prediction": "Rečenica: Prihodi od granta koji se koristi za kupovinu stalnih sredstava priznaju se kao odgođeni prihodi i prenose se u bilans us"}
+{"id": "ij_363", "prediction": "Rečenica: Proces integracije daleko je odmakao, što čini opravdanim smanjenje ovlasti Ureda registrara i njegovu transformaciju u nadzorno"}
+{"id": "ij_364", "prediction": "Rečenica: U okviru ovog odela vodi se istraga u 30 predmeta koji uključuju 48 osumnjičenih, od kojih su ne"}
+{"id": "ij_365", "prediction": "Jedno od ova dva mesta se finansira kroz projekt Pravda i ratni zločini koji finansira EU, a provodi Ured za demokratske institucije i l"}
+{"id": "ij_366", "prediction": "Komisija je održala nekoliko sastanaka, uključujući sastanak sa nadležnim osobljem VSTV-a, budući da bi Dokumentacioni"}
+{"id": "ij_367", "prediction": "Rečenica: Neke od ovih uposlenika je VSTV nakon tranzicije imenovalo na mesto tužilaca u kantonalnim i okružnim tužila"}
+{"id": "ij_368", "prediction": "Na primer, broj podignutih i potvrđenih optužnica, broj otvorenih istraga, okončanih istraga, itd."}
+{"id": "ij_369", "prediction": "Sporazumom utvrđen o je jasno mandat ovog Ureda koji se ogleda u Uposlenici Sudske uprave na radnom mestu pružanju administr"}
+{"id": "ij_370", "prediction": "Učenje u kontinuiranoj procjeni i regulaciji pravosuđa i regulaciji relevantnim za rad Tužilaštva sa ciljem povećanja njegove efekt"}
+{"id": "ij_371", "prediction": "Rečenica: Ove radne grupe su udružile članove raznih odela Suda i Ureda registrara, na taj način osiguravajući koordinaciju"}
+{"id": "ij_372", "prediction": "Ministarstvo vanjskih poslova SAD-a je finansiralo troškove štampanja ovog priručnika, a sve sudije Krivičnog odjel"}
+{"id": "ij_373", "prediction": "Rečenica: Navedeni predmeti obuhvataju optužbe za organizovani kriminal u vezi sa kriminalnim udruživanjem u svrhu činjenja krivi"}
+{"id": "ij_374", "prediction": "Rečenica: Oduzeti predmeti koji su korišteni za izvršenje krivičnog dela."}
+{"id": "ij_375", "prediction": "Rečenica: Shodno tome, revizija je provjerila pristupačnost financijskog sistema i glavne knjige i utvrdila da postoji adekvatna sig"}
+{"id": "ij_376", "prediction": "Rečenica: Glavni razlozi za prerasporedjelu su sledeći: • Raspored dežura: sve sudije za prvostepene postupke uključene su"}
+{"id": "ij_377", "prediction": "U toku trećeg tromjesečja, sudije Apelacionog odela Suda BiH su se preselili u nove prostorije, zajedno sa drugim službama za pr"}
+{"id": "ij_378", "prediction": "Tromjesečni izveštaj za investitore se izdaje svim investitorima i ako je potrebno može se pregledati."}
+{"id": "ij_379", "prediction": "Podrška koju je Ured registrara osigurao Tužilaštvu-Tužiteljstvu Bosne i Hercegovine u proteklom periodu je nemjerljiva, te"}
+{"id": "ij_380", "prediction": "Jedan domaći sudija koji je početkom godine otišao u penziju kasnije je odlukom Visokog sudskog i tužilačkog vijeć"}
+{"id": "ij_381", "prediction": "Rečenica: Početkom novembra je domaće osoblje Projekta za uspostavu Vijeća za ratne zločine predstavilo celi Projektni"}
+{"id": "ij_382", "prediction": "U svrhu vršenja nadzora nad provedbom Strategije, Vijeće ministara BiH dužno je formirati stalno i stručno nadzorno telo koje će sač"}
+{"id": "ij_383", "prediction": "Ovaj deo stavlja akcenat na ciljeve projekta, strukturu budžeta i operativne pretpostavke koje čine osnove budžeta, kako je to pre"}
+{"id": "ij_384", "prediction": "U odnosu na isti period prethodne godine su veće za 29,7%, a što je rezultat enormnog priliva naloga za isplatu i rešenja za"}
+{"id": "ij_385", "prediction": "Ovo je posledica udvostručenja nagrada braniocima kroz bolje procjene pravosudnih aktivnosti i potreba da se obuka i razvoj stru"}
+{"id": "ij_386", "prediction": "Rečenica: **Posebni zahtjevi i karakteristike rada ovih odela sprečavaju implementaciju ovog projekta kako je prvobitno bio osmišljen i"}
+{"id": "ij_387", "prediction": "Sud BiH i Tužilaštvo BiH pružaju pomoć sudovima i tužilaštvima na nižim nivoima pri definisanju sistemskih rešenja,"}
+{"id": "ij_388", "prediction": "Rečenica: Gubitak uslijed pada vrednosti kod potrafivanja uknjirenog u amortiziranom iznosu stornira se ako se kasnije povezati sa nekim"}
+{"id": "ij_389", "prediction": "GODINU KONTEKST KAO DAVTELJ USLUGE INTERNE REVIZIJE ZA URED REGISTRARA, MORA PRUŽITI TRANZICIJSKOM VJEĆ"}
+{"id": "ij_390", "prediction": "Rečenica: Prilikom podnošenja prijave za prijem na listu advokata, advokat je obavezan potpisati izjavu da će u slučaju bilo kak"}
+{"id": "ij_391", "prediction": "Rečenica: Osoblje UR pružalo je podršku radu međunarodnih tužilaca u Posebnim odjelima TBiH, te doprinijelo izgradn"}
+{"id": "ij_392", "prediction": "Vije prije izrade godi njeg izvještaj."}
+{"id": "ij_393", "prediction": "Rečenica: Sporazum razmatra prenos imovine Ureda registrara na pojedine domaće institucije kao deo te tranzicije."}
+{"id": "ij_394", "prediction": "Sud BiH stranama u postpuku je poslao presudu trećestepenog vijeća Apelacionog odjeljenja u Odjelu I za ratne zločine"}
+{"id": "ij_395", "prediction": "Nadalje, imajući u vidu njihovu važnost za celu zemlju, aktivnosti Posebnog odela za ratne zločine su bile fokusirane na raz"}
+{"id": "ij_396", "prediction": "Rečenica: Pored navedenog, za svakog angažiranog uposlenika u personalnom dosjeu je pohranjen pisani obrazloženi prijedlog r"}
+{"id": "ij_397", "prediction": "U službi za upravljanje mesta i ostavke, novi lan se imenuje u skladu sa stavom 1."}
+{"id": "ij_398", "prediction": "U dijelu o Tužilaštvu rezimiramo procijenjene ciljeve i rezultate posebnih odela."}
+{"id": "ij_399", "prediction": "Ovo je prilika da još jednom zahvalim svom osoblju Ureda registrara na njihovoj bezrezervnoj podršci i požrtvovanom radu,"}
+{"id": "qa_000", "prediction": "38/20"}
+{"id": "qa_001", "prediction": "1. (2)"}
+{"id": "qa_002", "prediction": "1"}
+{"id": "qa_003", "prediction": "1"}
+{"id": "qa_004", "prediction": "18."}
+{"id": "qa_005", "prediction": "(2)"}
+{"id": "qa_006", "prediction": "1."}
+{"id": "qa_007", "prediction": "1) (1)"}
+{"id": "qa_008", "prediction": "3. ZAJEDNIČKI SEKRETARIJAT SUDA"}
+{"id": "qa_009", "prediction": "4."}
+{"id": "qa_010", "prediction": "1. (1)"}
+{"id": "qa_011", "prediction": "5"}
+{"id": "qa_012", "prediction": "54."}
+{"id": "qa_013", "prediction": "Broj Su-1160-3/05"}
+{"id": "qa_014", "prediction": "1. **Razumno uvjerenje**"}
+{"id": "qa_015", "prediction": "1. **rizik**"}
+{"id": "qa_016", "prediction": "S."}
+{"id": "qa_017", "prediction": "14.7.2020."}
+{"id": "qa_018", "prediction": "Realizacija"}
+{"id": "qa_019", "prediction": "3."}
+{"id": "qa_020", "prediction": "broj:44/05"}
+{"id": "qa_021", "prediction": "967.167KM"}
+{"id": "qa_022", "prediction": "5"}
+{"id": "qa_023", "prediction": "5"}
+{"id": "qa_024", "prediction": "6. JAVNE NABAVE"}
+{"id": "qa_025", "prediction": "Broj: 01-29-1-PBiH-81/18"}
+{"id": "qa_026", "prediction": "Rukovodstvo"}
+{"id": "qa_027", "prediction": "3. SUSTAV UNUTARNJIH KONTROLA"}
+{"id": "qa_028", "prediction": "3"}
+{"id": "qa_029", "prediction": "8"}
+{"id": "qa_030", "prediction": "30"}
+{"id": "qa_031", "prediction": "44/05"}
+{"id": "qa_032", "prediction": "4"}
+{"id": "qa_033", "prediction": "1.194.421"}
+{"id": "qa_034", "prediction": "260"}
+{"id": "qa_035", "prediction": "6. JAVNE NABAVE"}
+{"id": "qa_036", "prediction": "6. specifičnosti"}
+{"id": "qa_037", "prediction": "8. KOMENTARI Sud je u ostavljenom roku dostavio komentare na ______ izvješća o obavljenoj reviziji."}
+{"id": "qa_038", "prediction": "U-7/12"}
+{"id": "qa_039", "prediction": "važeći zakoni u BiH"}
+{"id": "qa_040", "prediction": "pet"}
+{"id": "qa_041", "prediction": "1. **Nedostaje riječ ili broj: 1**"}
+{"id": "qa_042", "prediction": "1."}
+{"id": "qa_043", "prediction": "1) **najprioritetnije**"}
+{"id": "qa_044", "prediction": "Upravno odjeljenje."}
+{"id": "qa_045", "prediction": "1. **odjeljenja**"}
+{"id": "qa_046", "prediction": "156"}
+{"id": "qa_047", "prediction": "1. **Suda BiH**"}
+{"id": "qa_048", "prediction": "1. 1"}
+{"id": "qa_049", "prediction": "2020."}
+{"id": "qa_050", "prediction": "1. **važeći**"}
+{"id": "qa_051", "prediction": "1. **osiguranje funkcionalnog mehanizma upravljanja predmetima ratnih zločina**"}
+{"id": "qa_052", "prediction": "1."}
+{"id": "qa_053", "prediction": "2."}
+{"id": "qa_054", "prediction": "1. **strateško**"}
+{"id": "qa_055", "prediction": "SAP"}
+{"id": "qa_056", "prediction": "Ministarstvo pravde BiH"}
+{"id": "qa_057", "prediction": "1. **Zajedno sa**"}
+{"id": "qa_058", "prediction": "SPECIFIČNI CILJ"}
+{"id": "qa_059", "prediction": "1) procesuirati najsloženije i najprioritetnije predmete ratnih zločina u rokovima koje predviđa Strategija"}
+{"id": "qa_060", "prediction": "1. **ažuriranje**"}
+{"id": "qa_061", "prediction": "1."}
+{"id": "qa_062", "prediction": "2018."}
+{"id": "qa_063", "prediction": "286"}
+{"id": "qa_064", "prediction": "1. 1"}
+{"id": "qa_065", "prediction": "2014."}
+{"id": "qa_066", "prediction": "Ministarstvo pravde BiH"}
+{"id": "qa_067", "prediction": "1.1."}
+{"id": "qa_068", "prediction": "2."}
+{"id": "qa_069", "prediction": "1. 1"}
+{"id": "qa_070", "prediction": "1. broj riješenih predmeta"}
+{"id": "qa_071", "prediction": "2017."}
+{"id": "qa_072", "prediction": "1.317.890,95"}
+{"id": "qa_073", "prediction": "10-313/17"}
+{"id": "qa_074", "prediction": "* set propisanih obrazaca"}
+{"id": "qa_075", "prediction": "1."}
+{"id": "qa_076", "prediction": "2"}
+{"id": "qa_077", "prediction": "9."}
+{"id": "qa_078", "prediction": "13."}
+{"id": "qa_079", "prediction": "2"}
+{"id": "qa_080", "prediction": "3."}
+{"id": "qa_081", "prediction": "2."}
+{"id": "qa_082", "prediction": "2."}
+{"id": "qa_083", "prediction": "3"}
+{"id": "qa_084", "prediction": "Broj osoblja podrške tužilaštvu prema tužiocu"}
+{"id": "qa_085", "prediction": "70"}
+{"id": "qa_086", "prediction": "Broj osoblja za podršku po sudiji"}
+{"id": "qa_087", "prediction": "DIO"}
+{"id": "qa_088", "prediction": "4"}
+{"id": "qa_089", "prediction": "1. **Sud BiH**"}
+{"id": "qa_090", "prediction": "1."}
+{"id": "qa_091", "prediction": "broj završenih suđenja"}
+{"id": "qa_092", "prediction": "5"}
+{"id": "qa_093", "prediction": "¾"}
+{"id": "qa_094", "prediction": "3"}
+{"id": "qa_095", "prediction": "Broj sudskih dana"}
+{"id": "qa_096", "prediction": "1. Ovaj nivo aktivnosti znači da jedno pretresno vijeće može provesti između 73% i 76% svojih sudskih kapacit"}
+{"id": "qa_097", "prediction": "26"}
+{"id": "qa_098", "prediction": "2"}
+{"id": "qa_099", "prediction": "5"}
+{"id": "qa_100", "prediction": "1."}
+{"id": "qa_101", "prediction": "30%"}
+{"id": "qa_102", "prediction": "12"}
+{"id": "qa_103", "prediction": "2012."}
+{"id": "qa_104", "prediction": "2012."}
+{"id": "qa_105", "prediction": "2013"}
+{"id": "qa_106", "prediction": "1.2.2."}
+{"id": "qa_107", "prediction": "66"}
+{"id": "qa_108", "prediction": "5500"}
+{"id": "qa_109", "prediction": "1.3.6."}
+{"id": "qa_110", "prediction": "2012."}
+{"id": "qa_111", "prediction": "28."}
+{"id": "qa_112", "prediction": "949"}
+{"id": "qa_113", "prediction": "12005."}
+{"id": "qa_114", "prediction": "14.091.000.00"}
+{"id": "qa_115", "prediction": "31.12.2012."}
+{"id": "qa_116", "prediction": "Upravnom odjeljenju."}
+{"id": "qa_117", "prediction": "1.10.2011."}
+{"id": "qa_118", "prediction": "13"}
+{"id": "qa_119", "prediction": "2011."}
+{"id": "qa_120", "prediction": "98"}
+{"id": "qa_121", "prediction": "180.000,00"}
+{"id": "qa_122", "prediction": "1000"}
+{"id": "qa_123", "prediction": "18"}
+{"id": "qa_124", "prediction": "2011."}
+{"id": "qa_125", "prediction": "12.119.419,00"}
+{"id": "qa_126", "prediction": "1"}
+{"id": "qa_127", "prediction": "70"}
+{"id": "qa_128", "prediction": "2010."}
+{"id": "qa_129", "prediction": "Godišnji izvještaj Ureda registrara za 2010. godinu"}
+{"id": "qa_130", "prediction": "5"}
+{"id": "qa_131", "prediction": "2011."}
+{"id": "qa_132", "prediction": "82"}
+{"id": "qa_133", "prediction": "670"}
+{"id": "qa_134", "prediction": "2010."}
+{"id": "qa_135", "prediction": "1.080"}
+{"id": "qa_136", "prediction": "2011."}
+{"id": "qa_137", "prediction": "12.220.000,00"}
+{"id": "qa_138", "prediction": "92,10"}
+{"id": "qa_139", "prediction": "1. **broj**"}
+{"id": "qa_140", "prediction": "2010."}
+{"id": "qa_141", "prediction": "28"}
+{"id": "qa_142", "prediction": "27"}
+{"id": "qa_143", "prediction": "18"}
+{"id": "qa_144", "prediction": "29"}
+{"id": "qa_145", "prediction": "1. **Distrikta Brčko**"}
+{"id": "qa_146", "prediction": "2"}
+{"id": "qa_147", "prediction": "2"}
+{"id": "qa_148", "prediction": "2009."}
+{"id": "qa_149", "prediction": "15"}
+{"id": "qa_150", "prediction": "8. godine"}
+{"id": "qa_151", "prediction": "23"}
+{"id": "qa_152", "prediction": "9"}
+{"id": "qa_153", "prediction": "1"}
+{"id": "qa_154", "prediction": "broj"}
+{"id": "qa_155", "prediction": "8"}
+{"id": "qa_156", "prediction": "15"}
+{"id": "qa_157", "prediction": "BiH"}
+{"id": "qa_158", "prediction": "1223"}
+{"id": "qa_159", "prediction": "2008."}
+{"id": "qa_160", "prediction": "S tim u vezi, želimo da se zahvalimo predsjednici Suda BiH, glavnom tužiocu Tužilaštva BiH, članovima Tranzicijs"}
+{"id": "qa_161", "prediction": "20"}
+{"id": "qa_162", "prediction": "2008."}
+{"id": "qa_163", "prediction": "7 godina i 6 mjeseci."}
+{"id": "qa_164", "prediction": "8"}
+{"id": "qa_165", "prediction": "6"}
+{"id": "qa_166", "prediction": "19"}
+{"id": "qa_167", "prediction": "2008."}
+{"id": "qa_168", "prediction": "2008."}
+{"id": "qa_169", "prediction": "29. junom 2008. godine."}
+{"id": "qa_170", "prediction": "24"}
+{"id": "qa_171", "prediction": "860"}
+{"id": "qa_172", "prediction": "155.270"}
+{"id": "qa_173", "prediction": "4"}
+{"id": "qa_174", "prediction": "350"}
+{"id": "qa_175", "prediction": "650"}
+{"id": "qa_176", "prediction": "185"}
+{"id": "qa_177", "prediction": "2009."}
+{"id": "qa_178", "prediction": "2009."}
+{"id": "qa_179", "prediction": "1.9.4."}
+{"id": "qa_180", "prediction": "82"}
+{"id": "qa_181", "prediction": "1.10."}
+{"id": "qa_182", "prediction": "1"}
+{"id": "qa_183", "prediction": "2007."}
+{"id": "qa_184", "prediction": "Broj: Su-188/08"}
+{"id": "qa_185", "prediction": "1. **nemjerljiv doprinos**"}
+{"id": "qa_186", "prediction": "A-206/08"}
+{"id": "qa_187", "prediction": "1. **nije**"}
+{"id": "qa_188", "prediction": "1) razvoj i implementacija izvodljivih tužilačkih smjernica;"}
+{"id": "qa_189", "prediction": "1.5.1"}
+{"id": "qa_190", "prediction": "1.5.2"}
+{"id": "qa_191", "prediction": "2.3.6.3."}
+{"id": "qa_192", "prediction": "51"}
+{"id": "qa_193", "prediction": "Primarni fokus"}
+{"id": "qa_194", "prediction": "49"}
+{"id": "qa_195", "prediction": "41"}
+{"id": "qa_196", "prediction": "2007."}
+{"id": "qa_197", "prediction": "1. 2009."}
+{"id": "qa_198", "prediction": "Raspored sudnica sa po dvije sesije dnevno"}
+{"id": "qa_199", "prediction": "15"}
+{"id": "qa_200", "prediction": "2007."}
+{"id": "qa_201", "prediction": "Sudija registrara"}
+{"id": "qa_202", "prediction": "1. **dnevno**"}
+{"id": "qa_203", "prediction": "2007."}
+{"id": "qa_204", "prediction": "2007."}
+{"id": "qa_205", "prediction": "Odbor za edukaciju."}
+{"id": "qa_206", "prediction": "Plan tranzicije"}
+{"id": "qa_207", "prediction": "Ured registrara."}
+{"id": "qa_208", "prediction": "5"}
+{"id": "qa_209", "prediction": "2006."}
+{"id": "qa_210", "prediction": "29"}
+{"id": "qa_211", "prediction": "Broj pokrenutih istraga, potvrđenih optužnica, broju prvostepenih osuđujućih presuda i potvrđenih presuda i drugi pod"}
+{"id": "qa_212", "prediction": "7,7"}
+{"id": "qa_213", "prediction": "7"}
+{"id": "qa_214", "prediction": "9"}
+{"id": "qa_215", "prediction": "2004."}
+{"id": "qa_216", "prediction": "15"}
+{"id": "qa_217", "prediction": "3"}
+{"id": "qa_218", "prediction": "19"}
+{"id": "qa_219", "prediction": "20"}
+{"id": "qa_220", "prediction": "22"}
+{"id": "qa_221", "prediction": "23"}
+{"id": "qa_222", "prediction": "457"}
+{"id": "qa_223", "prediction": "1.1"}
+{"id": "qa_224", "prediction": "Kakav je napredak postignut u uspostavljanju postupaka ekstradicije sa Srbijom i Crnom Gorom i Hrvatskom?"}
+{"id": "qa_225", "prediction": "27"}
+{"id": "qa_226", "prediction": "13.6"}
+{"id": "qa_227", "prediction": "1. IZVJEŠTAJ O RADU 1.1 Rezultati na kraju 2005."}
+{"id": "qa_228", "prediction": "39"}
+{"id": "qa_229", "prediction": "8"}
+{"id": "qa_230", "prediction": "27"}
+{"id": "qa_231", "prediction": "godine"}
+{"id": "qa_232", "prediction": "10"}
+{"id": "qa_233", "prediction": "3"}
+{"id": "qa_234", "prediction": "ODGOVOR: 97"}
+{"id": "qa_235", "prediction": "6"}
+{"id": "qa_236", "prediction": "11"}
+{"id": "qa_237", "prediction": "1. **godine**"}
+{"id": "qa_238", "prediction": "20"}
+{"id": "qa_239", "prediction": "60"}
+{"id": "qa_240", "prediction": "60"}
+{"id": "qa_241", "prediction": "140"}
+{"id": "qa_242", "prediction": "22.12.2005."}
+{"id": "qa_243", "prediction": "Ured registrara."}
+{"id": "qa_244", "prediction": "Sporazum Uredu registrara"}
+{"id": "qa_245", "prediction": "Broj"}
+{"id": "qa_246", "prediction": "1. **Zahvaljujući ovim dostignućima**"}
+{"id": "qa_247", "prediction": "1. **registrara**"}
+{"id": "qa_248", "prediction": "1. **kao što su, npr. funkcije sudske uprave kako je opisano u Planu tranzicije**"}
+{"id": "qa_249", "prediction": "5"}
+{"id": "qa_250", "prediction": "88"}
+{"id": "qa_251", "prediction": "UVOD: ____."}
+{"id": "qa_252", "prediction": "Broj: 01-50-522/05"}
+{"id": "qa_253", "prediction": "godine"}
+{"id": "qa_254", "prediction": "Ureda registrara"}
+{"id": "qa_255", "prediction": "MANDAT"}
+{"id": "qa_256", "prediction": "34"}
+{"id": "qa_257", "prediction": "5"}
+{"id": "qa_258", "prediction": "5"}
+{"id": "qa_259", "prediction": "2006."}
+{"id": "qa_260", "prediction": "1. **državni**"}
+{"id": "qa_261", "prediction": "1. septembra 2004."}
+{"id": "qa_262", "prediction": "2004."}
+{"id": "qa_263", "prediction": "Faza VI"}
+{"id": "qa_264", "prediction": "1. Ovlasti Ureda registrara propisane Međunarodnim sporazumom o uspostavljanju Ureda registrara koji je potpisan 2004. godine us"}
+{"id": "qa_265", "prediction": "3."}
+{"id": "qa_266", "prediction": "6. Formiranje odbora"}
+{"id": "qa_267", "prediction": "7."}
+{"id": "qa_268", "prediction": "1. **Ured registrara**"}
+{"id": "qa_269", "prediction": "1. 2007. do 2009. godine."}
+{"id": "qa_270", "prediction": "6."}
+{"id": "qa_271", "prediction": "5"}
+{"id": "qa_272", "prediction": "99"}
+{"id": "qa_273", "prediction": "148"}
+{"id": "qa_274", "prediction": "24"}
+{"id": "qa_275", "prediction": "I."}
+{"id": "qa_276", "prediction": "25"}
+{"id": "qa_277", "prediction": "ODGOVOR: 2"}
+{"id": "qa_278", "prediction": "220"}
+{"id": "qa_279", "prediction": "U skladu sa ovim sporazumom, u okviru ______ registrara oformljena je Služba za podršku svjedocima."}
+{"id": "qa_280", "prediction": "24.01. 2005."}
+{"id": "qa_281", "prediction": "31."}
+{"id": "qa_282", "prediction": "4"}
+{"id": "qa_283", "prediction": "U okviru ovog plana, zasnovanog na očekivanjima Donatorske konferencije iz oktobra 2003. godine, bit ćemo u mogu"}
+{"id": "qa_284", "prediction": "Ureda registrara"}
+{"id": "qa_285", "prediction": "godine"}
+{"id": "qa_286", "prediction": "40"}
+{"id": "qa_287", "prediction": "1. **Riječ**: **\"______\"**"}
+{"id": "qa_288", "prediction": "Mr. Marinko Jurcevic"}
+{"id": "qa_289", "prediction": "1. 4"}
+{"id": "qa_290", "prediction": "16.1"}
+{"id": "qa_291", "prediction": "3."}
+{"id": "qa_292", "prediction": "4."}
+{"id": "qa_293", "prediction": "1904"}
+{"id": "qa_294", "prediction": "6."}
+{"id": "qa_295", "prediction": "24"}
+{"id": "qa_296", "prediction": "7."}
+{"id": "qa_297", "prediction": "8"}
+{"id": "qa_298", "prediction": "15"}
+{"id": "qa_299", "prediction": "2004"}
+{"id": "sib_000", "prediction": "health"}
+{"id": "sib_001", "prediction": "science/technology"}
+{"id": "sib_002", "prediction": "science/technology"}
+{"id": "sib_003", "prediction": "health"}
+{"id": "sib_004", "prediction": "science/technology"}
+{"id": "sib_005", "prediction": "health"}
+{"id": "sib_006", "prediction": "health"}
+{"id": "sib_007", "prediction": "health"}
+{"id": "sib_008", "prediction": "science/technology"}
+{"id": "sib_009", "prediction": "sports"}
+{"id": "sib_010", "prediction": "health"}
+{"id": "sib_011", "prediction": "sports"}
+{"id": "sib_012", "prediction": "health"}
+{"id": "sib_013", "prediction": "health"}
+{"id": "sib_014", "prediction": "health"}
+{"id": "sib_015", "prediction": "sports"}
+{"id": "sib_016", "prediction": "health"}
+{"id": "sib_017", "prediction": "health"}
+{"id": "sib_018", "prediction": "health"}
+{"id": "sib_019", "prediction": "health"}
+{"id": "sib_020", "prediction": "health"}
+{"id": "sib_021", "prediction": "science/technology"}
+{"id": "sib_022", "prediction": "health"}
+{"id": "sib_023", "prediction": "health"}
+{"id": "sib_024", "prediction": "science/technology"}
+{"id": "sib_025", "prediction": "health"}
+{"id": "sib_026", "prediction": "science/technology"}
+{"id": "sib_027", "prediction": "health"}
+{"id": "sib_028", "prediction": "science/technology"}
+{"id": "sib_029", "prediction": "science/technology"}
+{"id": "sib_030", "prediction": "science/technology"}
+{"id": "sib_031", "prediction": "health"}
+{"id": "sib_032", "prediction": "health"}
+{"id": "sib_033", "prediction": "health"}
+{"id": "sib_034", "prediction": "telekomunikacije"}
+{"id": "sib_035", "prediction": "health"}
+{"id": "sib_036", "prediction": "health"}
+{"id": "sib_037", "prediction": "health"}
+{"id": "sib_038", "prediction": "health"}
+{"id": "sib_039", "prediction": "science/technology"}
+{"id": "sib_040", "prediction": "health"}
+{"id": "sib_041", "prediction": "health"}
+{"id": "sib_042", "prediction": "science/technology"}
+{"id": "sib_043", "prediction": "sports"}
+{"id": "sib_044", "prediction": "health"}
+{"id": "sib_045", "prediction": "health"}
+{"id": "sib_046", "prediction": "health"}
+{"id": "sib_047", "prediction": "health"}
+{"id": "sib_048", "prediction": "health"}
+{"id": "sib_049", "prediction": "health"}
+{"id": "sib_050", "prediction": "health"}
+{"id": "sib_051", "prediction": "health"}
+{"id": "sib_052", "prediction": "sports"}
+{"id": "sib_053", "prediction": "health"}
+{"id": "sib_054", "prediction": "sports"}
+{"id": "sib_055", "prediction": "health"}
+{"id": "sib_056", "prediction": "health"}
+{"id": "sib_057", "prediction": "sport"}
+{"id": "sib_058", "prediction": "health"}
+{"id": "sib_059", "prediction": "sports"}
+{"id": "sib_060", "prediction": "health"}
+{"id": "sib_061", "prediction": "health"}
+{"id": "sib_062", "prediction": "health"}
+{"id": "sib_063", "prediction": "health"}
+{"id": "sib_064", "prediction": "health"}
+{"id": "sib_065", "prediction": "health"}
+{"id": "sib_066", "prediction": "health"}
+{"id": "sib_067", "prediction": "health"}
+{"id": "sib_068", "prediction": "sports"}
+{"id": "sib_069", "prediction": "sports"}
+{"id": "sib_070", "prediction": "health"}
+{"id": "sib_071", "prediction": "sports"}
+{"id": "sib_072", "prediction": "health"}
+{"id": "sib_073", "prediction": "health"}
+{"id": "sib_074", "prediction": "sport"}
+{"id": "sib_075", "prediction": "health"}
+{"id": "sib_076", "prediction": "health"}
+{"id": "sib_077", "prediction": "health"}
+{"id": "sib_078", "prediction": "sports"}
+{"id": "sib_079", "prediction": "health"}
+{"id": "sib_080", "prediction": "health"}
+{"id": "sib_081", "prediction": "sports"}
+{"id": "sib_082", "prediction": "science/technology"}
+{"id": "sib_083", "prediction": "health"}
+{"id": "sib_084", "prediction": "health"}
+{"id": "sib_085", "prediction": "sports"}
+{"id": "sib_086", "prediction": "health"}
+{"id": "sib_087", "prediction": "health"}
+{"id": "sib_088", "prediction": "health"}
+{"id": "sib_089", "prediction": "health"}
+{"id": "sib_090", "prediction": "health"}
+{"id": "sib_091", "prediction": "health"}
+{"id": "sib_092", "prediction": "health"}
+{"id": "sib_093", "prediction": "health"}
+{"id": "sib_094", "prediction": "health"}
+{"id": "sib_095", "prediction": "health"}
+{"id": "sib_096", "prediction": "health"}
+{"id": "sib_097", "prediction": "health"}
+{"id": "sib_098", "prediction": "health"}
+{"id": "sib_099", "prediction": "politics"}
+{"id": "sib_100", "prediction": "politics"}
+{"id": "sib_101", "prediction": "health"}
+{"id": "sib_102", "prediction": "politics"}
+{"id": "sib_103", "prediction": "health"}
+{"id": "sib_104", "prediction": "health"}
+{"id": "sib_105", "prediction": "sports"}
+{"id": "sib_106", "prediction": "health"}
+{"id": "sib_107", "prediction": "health"}
+{"id": "sib_108", "prediction": "health"}
+{"id": "sib_109", "prediction": "health"}
+{"id": "sib_110", "prediction": "health"}
+{"id": "sib_111", "prediction": "health"}
+{"id": "sib_112", "prediction": "health"}
+{"id": "sib_113", "prediction": "health"}
+{"id": "sib_114", "prediction": "health"}
+{"id": "sib_115", "prediction": "health"}
+{"id": "sib_116", "prediction": "health"}
+{"id": "sib_117", "prediction": "health"}
+{"id": "sib_118", "prediction": "health"}
+{"id": "sib_119", "prediction": "health"}
+{"id": "sib_120", "prediction": "health"}
+{"id": "sib_121", "prediction": "health"}
+{"id": "sib_122", "prediction": "health"}
+{"id": "sib_123", "prediction": "sport"}
+{"id": "sib_124", "prediction": "sports"}
+{"id": "sib_125", "prediction": "health"}
+{"id": "sib_126", "prediction": "health"}
+{"id": "sib_127", "prediction": "sports"}
+{"id": "sib_128", "prediction": "sports"}
+{"id": "sib_129", "prediction": "sports"}
+{"id": "sib_130", "prediction": "health"}
+{"id": "sib_131", "prediction": "health"}
+{"id": "sib_132", "prediction": "sport"}
+{"id": "sib_133", "prediction": "sports"}
+{"id": "sib_134", "prediction": "sports"}
+{"id": "sib_135", "prediction": "health"}
+{"id": "sib_136", "prediction": "health"}
+{"id": "sib_137", "prediction": "sports"}
+{"id": "sib_138", "prediction": "sports"}
+{"id": "sib_139", "prediction": "health"}
+{"id": "sib_140", "prediction": "sport"}
+{"id": "sib_141", "prediction": "sport"}
+{"id": "sib_142", "prediction": "health"}
+{"id": "sib_143", "prediction": "health"}
+{"id": "sib_144", "prediction": "health"}
+{"id": "sib_145", "prediction": "health"}
+{"id": "sib_146", "prediction": "health"}
+{"id": "sib_147", "prediction": "health"}
+{"id": "sib_148", "prediction": "health"}
+{"id": "sib_149", "prediction": "health"}
+{"id": "sib_150", "prediction": "health"}
+{"id": "sib_151", "prediction": "health"}
+{"id": "sib_152", "prediction": "health"}
+{"id": "sib_153", "prediction": "sports"}
+{"id": "sib_154", "prediction": "health"}
+{"id": "sib_155", "prediction": "health"}
+{"id": "sib_156", "prediction": "health"}
+{"id": "sib_157", "prediction": "health"}
+{"id": "sib_158", "prediction": "health"}
+{"id": "sib_159", "prediction": "health"}
+{"id": "sib_160", "prediction": "health"}
+{"id": "sib_161", "prediction": "sports"}
+{"id": "sib_162", "prediction": "health"}
+{"id": "sib_163", "prediction": "health"}
+{"id": "sib_164", "prediction": "health"}
+{"id": "sib_165", "prediction": "health"}
+{"id": "sib_166", "prediction": "health"}
+{"id": "sib_167", "prediction": "health"}
+{"id": "sib_168", "prediction": "health"}
+{"id": "sib_169", "prediction": "health"}
+{"id": "sib_170", "prediction": "sports"}
+{"id": "sib_171", "prediction": "health"}
+{"id": "sib_172", "prediction": "health"}
+{"id": "sib_173", "prediction": "sports"}
+{"id": "sib_174", "prediction": "sports"}
+{"id": "sib_175", "prediction": "health"}
+{"id": "sib_176", "prediction": "health"}
+{"id": "sib_177", "prediction": "health"}
+{"id": "sib_178", "prediction": "health"}
+{"id": "sib_179", "prediction": "**ekosistema**"}
+{"id": "sib_180", "prediction": "sports"}
+{"id": "sib_181", "prediction": "health"}
+{"id": "sib_182", "prediction": "health"}
+{"id": "sib_183", "prediction": "sports"}
+{"id": "sib_184", "prediction": "sports"}
+{"id": "sib_185", "prediction": "health"}
+{"id": "sib_186", "prediction": "health"}
+{"id": "sib_187", "prediction": "health"}
+{"id": "sib_188", "prediction": "health"}
+{"id": "sib_189", "prediction": "health"}
+{"id": "sib_190", "prediction": "sports"}
+{"id": "sib_191", "prediction": "health"}
+{"id": "sib_192", "prediction": "science/technology"}
+{"id": "sib_193", "prediction": "health"}
+{"id": "sib_194", "prediction": "health"}
+{"id": "sib_195", "prediction": "health"}
+{"id": "sib_196", "prediction": "geography"}
+{"id": "sib_197", "prediction": "health"}
+{"id": "sib_198", "prediction": "health"}
+{"id": "sib_199", "prediction": "health"}
+{"id": "sib_200", "prediction": "health"}
+{"id": "sib_201", "prediction": "science/technology"}
+{"id": "sib_202", "prediction": "geography"}
+{"id": "sib_203", "prediction": "health"}

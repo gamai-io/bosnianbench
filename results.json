@@ -1,0 +1,93 @@
+{
+  "benchmark": "BosnianBench",
+  "version": "2.1",
+  "updated": "2026-12-05",
+  "protocol": "greedy, max_new=48, bez sistema prompta; chat_template ako postoji (Qwen3: enable_thinking=False); post-process: prvi red / prva labela / prvi <tool_call>",
+  "how_to_read": "Overall = prosjek 5 zadataka. Zadaci tool_call i classification su sintetički (šabloni). Specijalisti se NE rangiraju po overallu — imaju svoj zadatak i svoju tabelu.",
+  "results": [
+    {
+      "model": "bs-sft-375m-v4",
+      "scope": "general",
+      "params": "375M",
+      "tokens": "2B + SFT",
+      "overall": 47.18,
+      "tool_call": 43.33,
+      "classification": 89.6,
+      "ijekavica": 74.75,
+      "reading": 0.44,
+      "topic_sib200": 76.96,
+      "diacritics": 34.14,
+      "date": "2026-12-06",
+      "note": "SFT mix: tool_call 36 alata + classification + ijekavica + reading + diacritics + topic; v3 bench"
+    },
+    {
+      "model": "Qwen3-0.6B",
+      "scope": "general",
+      "params": "0.6B",
+      "tokens": null,
+      "overall": 8.49,
+      "tool_call": 0.0,
+      "classification": 20.4,
+      "ijekavica": 0.0,
+      "reading": 0.0,
+      "topic_sib200": 22.1,
+      "date": "2026-12-05",
+      "note": "generalni model, chat template, thinking off"
+    },
+    {
+      "model": "bs-base-375m-t2b",
+      "scope": "general",
+      "params": "375M",
+      "tokens": "2B",
+      "overall": 0.54,
+      "tool_call": 0.0,
+      "classification": 0.0,
+      "ijekavica": 2.5,
+      "reading": 0.2,
+      "topic_sib200": 0.0,
+      "date": "2026-12-05",
+      "note": "base LM (nastavlja tekst, nije instrukcijski)"
+    },
+    {
+      "model": "slučajan izbor",
+      "scope": "baseline",
+      "params": null,
+      "tokens": null,
+      "overall": 8.98,
+      "tool_call": 0.0,
+      "classification": 26.8,
+      "ijekavica": 0.2,
+      "reading": 1.7,
+      "topic_sib200": 16.2,
+      "date": "2026-12-05",
+      "note": "referentna vrijednost; overall je na nivou slučajnog"
+    }
+  ],
+  "specialists": [
+    {
+      "model": "bs-toolcall-375m-t4b",
+      "scope": "specialist",
+      "task": "tool_call",
+      "params": "375M",
+      "tokens": "4B",
+      "task_score": 8.0,
+      "task_score_scope": "24 alata (18 nikad nije vidio)",
+      "task_score_in_domain": 31.2,
+      "in_domain_scope": "6 alata koje je učio, 77 itema",
+      "name_acc_in_domain": 77.9,
+      "date": "2026-12-05",
+      "note": "tool-call specijalist; classification/reading/topic nisu cilj"
+    }
+  ],
+  "benchmark_version": "3.0",
+  "note": "v3: 6 zadataka, overall ponderisan brojem itema. Stariji redovi su v2 (5 zadataka, bez diacritics).",
+  "chance": {
+    "tool_call": 0.0,
+    "classification": 25.0,
+    "ijekavica": 0.0,
+    "reading": 0.0,
+    "topic_sib200": 14.29,
+    "diacritics": 0.0
+  },
+  "items_v3": 2704
+}
