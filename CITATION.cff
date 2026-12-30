@@ -10,3 +10,4 @@ authors:
 license: CC-BY-SA-4.0
 repository-code: "https://github.com/gamai-io/bosnianbench"
 url: "https://huggingface.co/datasets/BH-Language-AI/bosnianbench"
+doi: "10.5281/zenodo.25799666"

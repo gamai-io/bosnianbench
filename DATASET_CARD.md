@@ -17,6 +17,8 @@ tags:
   - benchmark
 ---
 
+**Paper:** [BosnianBench_v3.0.pdf](https://huggingface.co/datasets/BH-Language-AI/bosnianbench/resolve/main/BosnianBench_v3.0.pdf) · **Zenodo DOI:** [10.5281/zenodo.25799666](https://doi.org/10.5281/zenodo.25799666) · **GitHub:** https://github.com/gamai-io/bosnianbench
+
 # Bosnian LLM Evaluation — **BosnianBench v3.0**
 
 > **Nije isto što i „BosnianBench“ metrički set za prevođenje** (Lilly, bs→en, 200 ciljnih + 50 kontrolnih rečenica). Ovo je **LLM evaluacioni benchmark v3.0** — druga svrha, drugi podaci, drugi scorer.

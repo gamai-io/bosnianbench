@@ -6,6 +6,9 @@ date: "2026-12-30"
 lang: bs
 ---
 
+
+> **Zenodo DOI:** [10.5281/zenodo.25799666](https://doi.org/10.5281/zenodo.25799666) · GitHub: https://github.com/gamai-io/bosnianbench
+
 # Apstrakt
 
 Predstavljamo **BosnianBench**, javni benchmark za bosanski jezik sa 2.704 itema u šest zadataka
