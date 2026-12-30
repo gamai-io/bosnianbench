@@ -7,7 +7,7 @@
 and **250 sealed (private) items** with a cryptographic commitment. Scoring is deterministic Python
 (`score.py`, stdlib only), with per-task accuracy, 95% bootstrap CI, and above-chance scores.
 
-**Paper:** [`BosnianBench_v3.0.pdf`](BosnianBench_v3.0.pdf) · source [`PAPER.md`](PAPER.md) · **Zenodo DOI:** [10.5281/zenodo.25799666](https://doi.org/10.5281/zenodo.25799666) ·
+**Article:** [https://dev.to/renatoschustdot/bosnianbench-v30-a-public-bosnian-llm-benchmark-with-an-explicit-contamination-account-2afm](https://dev.to/renatoschustdot/bosnianbench-v30-a-public-bosnian-llm-benchmark-with-an-explicit-contamination-account-2afm) · **Paper:** [`BosnianBench_v3.0.pdf`](BosnianBench_v3.0.pdf) · source [`PAPER.md`](PAPER.md) · **Zenodo DOI:** [10.5281/zenodo.25799666](https://doi.org/10.5281/zenodo.25799666) ·
 Hugging Face dataset: [BH-Language-AI/bosnianbench](https://huggingface.co/datasets/BH-Language-AI/bosnianbench)
 
 ## Tasks (2,704 public items)
